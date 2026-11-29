@@ -1,0 +1,11 @@
+{%- comment -%}
+Textlogo links oben (ersetzt den langen Seitentitel des Themes).
+Texte in _config.yml unter „kurs“, Farbe in _sass/custom/setup.scss.
+{%- endcomment -%}
+<span class="kurs-marke" aria-label="{{ site.title }}">
+  <span class="kurs-marke-zeichen" aria-hidden="true">{{ site.kurs.kuerzel }}</span>
+  <span class="kurs-marke-text" aria-hidden="true">
+    <span class="kurs-marke-name">{{ site.kurs.name }}</span>
+    <span class="kurs-marke-zusatz">{{ site.kurs.zusatz }}</span>
+  </span>
+</span>

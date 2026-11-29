@@ -1,0 +1,7 @@
+// Farbschema „kurs“: alle Farben aus der Kursfarbe in _sass/custom/setup.scss.
+
+$link-color: scale-color($kurs-farbe, $lightness: 12%, $saturation: 25%);
+$btn-primary-color: $kurs-farbe;
+$body-heading-color: mix($kurs-farbe, #1e2430, 55%);
+$sidebar-color: $kurs-hell;
+$feedback-color: $kurs-zart;

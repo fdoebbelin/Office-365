@@ -144,6 +144,16 @@ nav_order: 1
 - `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `README.md`, `STRUKTUR.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
 - Übergangsweise blendet `_config.yml` (`defaults`) Aufbaumodule und Materialien noch aus der Navigation aus, bis sie Kopfzeilen haben.
 
+### Gestaltung: Kursfarbe und Textlogo
+
+Alle Kurse auf GitHub Pages haben dieselbe Gestaltung, jeder Kurs mit einer **eigenen Grundfarbe**.
+
+- **Kursfarbe:** `$kurs-farbe` (Grundfarbe) und `$kurs-akzent` in `_sass/custom/setup.scss`. Alle übrigen Farben leiten sich davon ab: das Farbschema `kurs` (`_sass/color_schemes/kurs.scss`, in `_config.yml` `color_scheme: kurs`) und der Abschnitt „Kursmarke“ in `_sass/custom/custom.scss`. Dieser Kurs: Dunkelblau `#1F3A5F` und Bernstein `#E8A33D` wie die Folien.
+- **Textlogo** links oben aus `_includes/title.html`: Farbfeld mit Kürzel, daneben Name und Zusatz. Die Texte und die Fußzeile der Seitenleiste stehen in `_config.yml` unter `kurs`. Kurz halten – der Kopf der Seitenleiste ist nur 60 px hoch, längerer Text wird abgeschnitten.
+- **Neuer Kurs:** `_includes/title.html`, `_includes/nav_footer_custom.html`, `_sass/custom/setup.scss`, `_sass/color_schemes/kurs.scss` und den Abschnitt „Kursmarke“ aus `custom.scss` übernehmen, dann nur Farbe und Texte ändern. Weiße Schrift muss auf der Grundfarbe lesbar sein (Kontrast mindestens 4,5 : 1).
+- Nur einfache Sass-Funktionen (`mix`, `scale-color`), kein `@use` – GitHub Pages baut mit LibSass. Variablen, die `custom.scss` braucht, gehören in `setup.scss`, sonst scheitern die Theme-Varianten „light“ und „dark“.
+- Keine Schriften oder Skripte von fremden Servern (etwa Google Fonts) – Datenschutz.
+
 ### Downloads
 
 - **Zuordnung zum Modul über den Ordner:** `_resources/Grundkurs/Block-NN/`, `_resources/Aufbau-Word/`, `_resources/Aufbau-Excel/`, `_resources/Aufbau-Verknüpfung/`, `_resources/Materialien/`. Ordnernamen genau wie die Modulordner; die Module und ihre Reihenfolge stehen in `_config.yml` unter `module`.

@@ -1,0 +1,12 @@
+// Kursfarbe – eine Grundfarbe je Kurs.
+// Für einen anderen Kurs nur $kurs-farbe (und bei Bedarf $kurs-akzent) ändern;
+// alle übrigen Farben leiten sich davon ab. Die Grundfarbe muss so dunkel sein,
+// dass weiße Schrift darauf gut lesbar ist (Kontrast mindestens 4,5 : 1).
+// Nur einfache Sass-Funktionen (mix, scale-color): GitHub Pages baut mit LibSass.
+// Das Theme lädt diese Datei vor jedem Farbschema.
+
+$kurs-farbe: #1f3a5f;   // Dunkelblau wie die Kopfleiste der Folien
+$kurs-akzent: #e8a33d;  // Bernstein wie der Akzent auf den Folien
+
+$kurs-hell: mix($kurs-farbe, #fff, 6%);    // Seitenleiste, Tabellenköpfe
+$kurs-zart: mix($kurs-farbe, #fff, 12%);   // aktiver Eintrag, Hover
