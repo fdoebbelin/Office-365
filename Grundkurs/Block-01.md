@@ -21,6 +21,7 @@ Bevor es mit E-Mails, Texten und Tabellen losgeht, lernen Sie Ihr Werkzeug kenne
 > - Die drei Programme Outlook, Word und Excel benennen und sagen, wofür Sie sie im Facility Management brauchen
 > - Desktop, Taskleiste und Startmenü unterscheiden
 > - Programme über das Startmenü öffnen und wieder schließen
+> - Übungsdateien herunterladen und aus dem Ordner „Downloads“ öffnen
 > - Zwischen geöffneten Programmen wechseln
 > - Fenster nebeneinander anordnen
 > - Das Szenario „Haus Lichtblick“ in Grundzügen beschreiben
@@ -100,6 +101,28 @@ Das Startmenü öffnet sich auch mit der **Windows-Taste** auf der Tastatur – 
 {: .tipp }
 Liegt auf dem Desktop eine Verknüpfung zum Programm, genügt ein Doppelklick darauf.
 
+## Übungsdateien herunterladen und öffnen
+
+Zu jedem Block gehören Übungsdateien: Word- und Excel-Dateien, mit denen Sie die Aufgaben lösen. Sie stehen auf der Seite des Blocks ganz unten unter **„Übungsdateien“**. Was Sie herunterladen, legt Windows im Ordner **„Downloads“** ab – wie Post, die erst einmal im Eingangskorb landet.
+
+**Herunterladen**
+
+1. Scrollen Sie auf der Seite des Blocks nach unten zu **„Übungsdateien“**.
+2. Klicken Sie auf den Dateinamen, zum Beispiel `Block-01-Mieterliste.xlsx`. Die Datei wird heruntergeladen.
+3. Wiederholen Sie das für jede Datei, die Sie brauchen.
+
+**Öffnen**
+
+1. Klicken Sie in der Taskleiste auf das Ordnersymbol, den **Explorer**.
+2. Klicken Sie links auf **„Downloads“**.
+3. Doppelklicken Sie auf die Datei. Eine `.docx`-Datei öffnet sich in Word, eine `.xlsx`-Datei in Excel.
+
+{: .merke }
+Oben erscheint eine gelbe Leiste **„Geschützte Ansicht“**? Dateien aus dem Internet öffnen Word und Excel zuerst schreibgeschützt – zum Schutz vor Schadprogrammen. Zum Lesen müssen Sie nichts tun. Möchten Sie etwas ändern, klicken Sie auf **„Bearbeitung aktivieren“**. Das ist bei den Übungsdateien des Kurses unbedenklich.
+
+{: .tipp }
+Den Explorer öffnen Sie auch mit der Tastatur: **Windows-Taste+E**.
+
 ## Zwischen Programmen wechseln
 
 1. Schauen Sie in die Taskleiste. Jedes geöffnete Programm hat dort ein Symbol, darunter einen kleinen Strich.
@@ -174,6 +197,8 @@ Tippen Sie den Namen ins Suchfeld des Startmenüs: „Outlook“, „Word“ ode
 | Das Windows-Symbol steht woanders als auf der Abbildung. | Nach dem Symbol suchen, nicht nach der Position. Wer es links haben möchte: „Einstellungen“ → „Personalisierung“ → „Taskleiste“ → „Verhalten der Taskleiste“ → „Taskleistenausrichtung“. |
 | Ein Programm fragt nach einer Anmeldung. | Mit dem Konto anmelden, das Sie für Microsoft 365 bekommen haben. |
 | Das Programm startet nicht oder fehlt. | Prüfen, ob Microsoft 365 installiert ist: „Einstellungen“ → „Apps“ → „Installierte Apps“, nach „Microsoft 365“ suchen. Fehlt es, die IT fragen. |
+| Ich finde die heruntergeladene Datei nicht. | Im Explorer links auf „Downloads“ klicken. Die neueste Datei steht meist ganz oben. |
+| Oben steht „Geschützte Ansicht“, ich kann nichts ändern. | Die Datei stammt aus dem Internet. Auf „Bearbeitung aktivieren“ klicken. |
 | Ein Fenster ist verschwunden. | Es ist verkleinert. In der Taskleiste auf das Programmsymbol klicken. |
 | Die Maus ist ungewohnt. | Startmenü mit der Windows-Taste öffnen, Programmnamen tippen, Enter drücken. |
 
@@ -184,6 +209,7 @@ Können Sie …
 - [ ] Outlook, Word und Excel benennen und je eine Aufgabe aus dem Haus Lichtblick nennen?
 - [ ] Desktop, Taskleiste und Startmenü auf Ihrem Bildschirm zeigen?
 - [ ] alle drei Programme über das Startmenü öffnen?
+- [ ] eine Übungsdatei herunterladen und aus dem Ordner „Downloads“ öffnen?
 - [ ] zwischen zwei Programmen wechseln – mit der Maus und mit Alt+Tab?
 - [ ] zwei Fenster nebeneinander einrasten lassen?
 - [ ] drei Fenster mit einem Andocklayout anordnen?
