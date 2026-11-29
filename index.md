@@ -6,7 +6,7 @@ permalink: /
 
 # Microsoft 365 im Facility Management
 
-Kurs für Einsteigerinnen und Einsteiger: Outlook, Word und Excel im Arbeitsalltag – zum Selbststudium oder im Einzelcoaching, ohne festen Zeitplan. Alle Übungen spielen im **Haus Lichtblick**, einem Berliner Bürogebäude, das die Teilnehmenden als Koordination des Facility Managements betreuen. Namen, Firmen und Adressen sind erfunden.
+Kurs für Einsteigerinnen und Einsteiger: Outlook, Word und Excel im Arbeitsalltag – zum Selbststudium oder im Einzelcoaching, ohne festen Zeitplan. Alle Übungen spielen im **Haus Lichtblick**, einem Berliner Bürogebäude, das Sie als Koordination des Facility Managements betreuen. Namen, Firmen und Adressen sind erfunden.
 
 ## Kursaufbau
 
@@ -22,7 +22,7 @@ Kurs für Einsteigerinnen und Einsteiger: Outlook, Word und Excel im Arbeitsallt
 
 ## Übungsblätter, Handouts und Übungsdateien
 
-Datei anklicken – sie wird heruntergeladen. Speichern Sie die Übungsdateien in den Ordner, den Ihre Lehrkraft nennt (im Kursraum `C:\Kurs\Uebungen`). Lösungen erst ansehen, wenn Sie die Übung selbst probiert haben.
+Datei anklicken – sie landet im Ordner „Downloads“. Öffnen Sie sie von dort. Oben erscheint die gelbe Leiste „Geschützte Ansicht“: Klicken Sie auf „Bearbeitung aktivieren“, wenn Sie in der Datei arbeiten wollen. Eigene Dateien speichern Sie ab Block 04 im Ordner `Dokumente\Haus-Lichtblick`. Lösungen erst ansehen, wenn Sie die Übung selbst probiert haben.
 
 {% for m in site.module %}
 {%- assign ordnerpfad = m.ordner | append: "/" -%}
