@@ -26,7 +26,7 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 ## Nächster Schritt
 
 1. Alle Word- und Excel-Dateien einmal in Microsoft 365 öffnen (lokal nur gegen das Schema geprüft bzw. ausgelesen, nicht angesehen), besonders die Diagramme in `Block-10-Loesung-Diagramme.xlsx` und `Block-11-Strom.xlsx`.
-2. Die Punkte unter „Vor dem ersten Kurs prüfen“ in `README.md` an einem PC kontrollieren (viele neue Menünamen aus Block 02–11).
+2. Die Punkte unter „Vor dem ersten Kurs prüfen“ in `STRUKTUR.md` an einem PC kontrollieren (viele neue Menünamen aus Block 02–11).
 3. Später: Aufbaumodule und Materialien mit Kopfzeilen in die Navigation holen (`defaults` mit `nav_exclude` in `_config.yml` entfernen).
 
 ## Offene Entscheidungen
