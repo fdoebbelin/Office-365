@@ -6,7 +6,7 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 
 ## Sitzungen
 
-1. **Zu Beginn** `HANDOFF.md` lesen: Stand, nächster Schritt, offene Entscheidungen. Danach `README.md` für den Überblick.
+1. **Zu Beginn** `HANDOFF.md` lesen: Stand, nächster Schritt, offene Entscheidungen. Danach `README.md` (Kursbeschreibung) und `STRUKTUR.md` (Aufbau und Arbeitsstand) für den Überblick.
 2. **Während der Arbeit** kleine Schritte, je abgeschlossener Einheit ein Commit (siehe unten).
 3. **Am Ende** `HANDOFF.md` nachführen und committen: Stand, Erledigtes, nächster Schritt, offene Entscheidungen. Kurz halten – Details stehen in den Commits.
 
@@ -14,7 +14,7 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 
 - **Erst lesen, dann schreiben.** Vor jeder Änderung den betroffenen Block bzw. die Einheit, die Nachbarblöcke (Verweise „Weiter“!) und `00 Referenz Haus Lichtblick.md` lesen.
 - **Nachfragen statt raten.** Neue Blöcke, Umbauten der Struktur oder des Szenarios erst vorschlagen und bestätigen lassen.
-- **Nichts erfinden.** Keine Menübefehle, Tastenkürzel oder Funktionen angeben, die nicht sicher stimmen. Ungeprüfte Angaben kennzeichnen und in `README.md` unter „Vor dem ersten Kurs prüfen“ eintragen.
+- **Nichts erfinden.** Keine Menübefehle, Tastenkürzel oder Funktionen angeben, die nicht sicher stimmen. Ungeprüfte Angaben kennzeichnen und in `STRUKTUR.md` unter „Vor dem ersten Kurs prüfen“ eintragen.
 - **Nicht löschen** ohne ausdrückliche Freigabe. Zusammenführen ist erlaubt, wenn es vereinbart ist; die Historie bewahrt das Alte. Vereinbart war: Beim Umstellen der Grundkurs-Blöcke gingen Leitfaden, Handout und Folientexte in der Lerneinheit auf und wurden danach entfernt (abgeschlossen).
 - **Kein Push** ohne Freigabe.
 
@@ -22,7 +22,8 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 
 | Pfad | Inhalt |
 |---|---|
-| `README.md` | Kursübersicht, Version und Umgebung, ungeprüfte Angaben, fehlende Dateien, Herkunft |
+| `README.md` | Link zur Website und Kursbeschreibung, keine Angaben zur Struktur |
+| `STRUKTUR.md` | Aufbau, Version und Umgebung, ungeprüfte Angaben, fehlende Dateien, Herkunft |
 | `00 Referenz Haus Lichtblick.md` | **Szenario-Daten**: Gebäude, Räume, Personen, Dienstleister, Mieterliste, Inventar, Energieverbrauch, Wartungsprotokoll, Checklisten |
 | `Grundkurs/` | `index.md` (Übersicht), je Block die Lerneinheit `Block-NN.md` und das Übungsblatt `Block-NN-Uebungsblatt.md`; Block 06 und 07 sind Übungsblöcke (Praxisfall, Selbsttest) ohne neuen Stoff |
 | `Aufbau-Word/`, `Aufbau-Excel/`, `Aufbau-Verknüpfung/` | je `00 Ablauf.md` und nummerierte Einheiten `NN Thema.md`, Ergänzungen als `NNa Thema.md` |
@@ -107,7 +108,7 @@ Sparsam einsetzen: höchstens ein, zwei Kästen je Abschnitt.
 - Excel-Dateien für Lese- oder Einstiegsübungen mit festen Werten. Formeln nur, wo die Übung sie braucht – heruntergeladene Dateien öffnen in der „Geschützten Ansicht“, ungerechnete Formeln zeigen dort nichts an.
 - Lösungsdateien mit Formeln: In der Datei stehen Funktionsnamen englisch (`SUM`, `AVERAGE` – Vorgabe des Dateiformats, Excel zeigt sie deutsch an). Ergebnisse im Skript berechnen, mit `assert` gegen die Lösungen im Übungsblatt prüfen und als zwischengespeicherte Werte in die Datei schreiben (Funktion `cache_values` in `_werkzeuge/block-08-xlsx.py`). So zeigt die Datei auch in der „Geschützten Ansicht“ Ergebnisse.
 - Erzeugt mit `_werkzeuge/` (`block-NN-docx.js` mit dem npm-Paket `docx`, `block-NN-xlsx.py` mit `openpyxl`). Nach dem Erzeugen prüfen: Word-Dateien gegen das Schema validieren, Excel-Werte auslesen und mit den Lösungen vergleichen.
-- Die Aufbaumodule nennen zum Teil noch Dateien nach altem Schema (`Uebung-A1-…`); beim Erstellen auf das neue Namensschema wechseln und `README.md` („Fehlende Dateien“) nachführen.
+- Die Aufbaumodule nennen zum Teil noch Dateien nach altem Schema (`Uebung-A1-…`); beim Erstellen auf das neue Namensschema wechseln und `STRUKTUR.md` („Fehlende Dateien“) nachführen.
 
 ### Aufbaumodule
 
@@ -140,7 +141,7 @@ nav_order: 1
 - `nav_order` als Zahl; sie legt die Reihenfolge unter derselben übergeordneten Seite fest.
 - Grundkurs: `Grundkurs/index.md` → Lerneinheit `Block-NN.md` (Titel „Block NN – Thema“, `has_children: true`) → Übungsblatt (1).
 - Ändert sich Titel oder Programm eines Blocks, auch die Tabelle in `Grundkurs/index.md` und die Verweise „Weiter“ der Nachbarblöcke anpassen.
-- `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `README.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
+- `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `README.md`, `STRUKTUR.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
 - Übergangsweise blendet `_config.yml` (`defaults`) Aufbaumodule und Materialien noch aus der Navigation aus, bis sie Kopfzeilen haben.
 
 ### Downloads
@@ -167,7 +168,7 @@ grep -rn "2019\|2016\|Office 20\|Tabellentools\|Diagrammtools" --include=*.md . 
 grep -rn "Strg *+ *[BIU]\b" --include=*.md .                      # englische Kürzel – Treffer einzeln prüfen
 grep -rnE "=(SUM|AVERAGE|COUNT|IF|VLOOKUP)\(" --include=*.md Aufbau-Excel Materialien/Excel Grundkurs   # englische Funktionen in Excel
 grep -rln "{{\|{%" --include=*.md . | grep -vE '^(\./)?(index|AGENTS)\.md$|^(\./)?Grundkurs/Block-[0-9]{2}\.md$'   # Liquid-Zeichen stören Jekyll – darf nichts liefern
-git -c core.quotePath=false ls-files '*.md' | grep -vE '^(AGENTS|CLAUDE|HANDOFF|README)\.md$|^_resources/|^Aufbau-|^Materialien/' | while IFS= read -r f; do head -1 "$f" | grep -qx -- '---' || echo "ohne Kopfzeile: $f"; done   # darf nichts liefern
+git -c core.quotePath=false ls-files '*.md' | grep -vE '^(AGENTS|CLAUDE|HANDOFF|README|STRUKTUR)\.md$|^_resources/|^Aufbau-|^Materialien/' | while IFS= read -r f; do head -1 "$f" | grep -qx -- '---' || echo "ohne Kopfzeile: $f"; done   # darf nichts liefern
 grep -rnE "[0-9]{1,2}:[0-9]{2}( |–|-)|Minuten|[0-9] Min\b|Tag [12]\b" Grundkurs/Block-[0-9][0-9].md Grundkurs/*Uebungsblatt.md | grep -vE 'Uhr|Minuten vorher'   # Zeitangaben in Lerneinheiten – darf nichts liefern (Uhrzeiten von Terminen mit „Uhr“ und Erinnerungen sind erlaubt)
 ```
 

@@ -13,12 +13,13 @@ plugins:
 include:
   - _resources
 
-# Nicht auf die Seite: Regeln für Agenten, Übergabe, README (die Startseite ist index.md).
+# Nicht auf die Seite: Regeln für Agenten, Übergabe, README, STRUKTUR (die Startseite ist index.md).
 exclude:
   - AGENTS.md
   - CLAUDE.md
   - HANDOFF.md
   - README.md
+  - STRUKTUR.md
 
 # Just the Docs
 search_enabled: true
