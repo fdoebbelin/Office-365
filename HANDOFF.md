@@ -2,14 +2,14 @@
 
 | | |
 |---|---|
-| Stand | 2026-11-27 |
-| Branch | main (gepusht) |
+| Stand | 2026-11-29 |
+| Branch | main (gepusht, Änderungen über Pull Requests #1–#5) |
 
 ## Stand
 
 Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbststudium und Einzelcoaching ohne festen Zeitplan** ausgerichtet. Jeder Grundkurs-Block ist eine Lerneinheit (Leitfaden, Handout und Folien gebündelt, Folien als SVG, farbige Kästen) mit eigenem Übungsblatt (Seite und `.docx`) und echten Übungsdateien. Regeln in `AGENTS.md`.
 
-**Alle zwölf Blöcke sind umgestellt und committet.**
+**Alle zwölf Blöcke sind umgestellt und committet.** Die Website hat seit 2026-11-29 ein Textlogo, eine eigene Kursfarbe und ruhigere Folien.
 
 ## Erledigt
 
@@ -23,11 +23,20 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 - Gepusht; der Kurs ist auf GitHub Pages bis Block 12 zu sehen
 - Korrigiert u. a.: Excel-Diagramm wird in Word eingebettet, nicht als Bild eingefügt (Block 11); „Format > Absatz“ → Layout → Abstand (Block 04)
 
+**Sitzung 2026-11-29** (über die Claude-Code-Webschnittstelle, je Änderung ein Pull Request):
+
+- `README.md`: beginnt mit dem Link zur Website und einer Kursbeschreibung; alle Angaben zur Struktur stehen jetzt in `STRUKTUR.md` (#1)
+- Startseite: Anrede „Sie“, Download-Ordner und „Geschützte Ansicht“ wie im Grundkurs statt „Lehrkraft“ und `C:\Kurs\Uebungen` (#1)
+- Website: abgeschnittener Titel links oben durch Textlogo ersetzt; Kursfarbe Dunkelblau `#1F3A5F` mit Akzent Bernstein `#E8A33D`, eigenes Farbschema `kurs`, deutsche Fußzeile in der Seitenleiste; Regeln für weitere Kurse in `AGENTS.md` unter „Gestaltung“ (#2)
+- Folien: Kopfleiste mit Titel und Fußzeile entfernt, Titel steht nur noch als Überschrift auf der Seite; Format jetzt 1280 × 580 (#3, #4)
+- Block 01: neuer Abschnitt „Übungsdateien herunterladen und öffnen“ (#5)
+
 ## Nächster Schritt
 
 1. Alle Word- und Excel-Dateien einmal in Microsoft 365 öffnen (lokal nur gegen das Schema geprüft bzw. ausgelesen, nicht angesehen), besonders die Diagramme in `Block-10-Loesung-Diagramme.xlsx` und `Block-11-Strom.xlsx`.
 2. Die Punkte unter „Vor dem ersten Kurs prüfen“ in `STRUKTUR.md` an einem PC kontrollieren (viele neue Menünamen aus Block 02–11).
 3. Später: Aufbaumodule und Materialien mit Kopfzeilen in die Navigation holen (`defaults` mit `nav_exclude` in `_config.yml` entfernen).
+4. Weitere Kurs-Repositorys mit derselben Gestaltung auf GitHub Pages anlegen, je Kurs eine eigene Grundfarbe (Anleitung in `AGENTS.md` unter „Gestaltung: Kursfarbe und Textlogo“).
 
 ## Offene Entscheidungen
 
@@ -38,3 +47,4 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 
 - npm-Paket `docx@9` und Python mit `openpyxl`, `lxml`, `defusedxml` in einem Arbeitsordner außerhalb des Repositorys (`NODE_PATH` setzen); Word-Dateien mit dem `validate.py` der docx-Skill prüfen; Folien mit `magick` als PNG ansehen
 - Block 11: Diagrammbild erst mit `block-11-xlsx.py` als SVG erzeugen, mit `magick` in PNG wandeln, dann `block-11-docx.js … <png>`
+- Website lokal ansehen (die Live-Seite ist aus Cloud-Sitzungen nicht erreichbar): in einem Arbeitsordner Gemfile mit `jekyll ~> 4.3`, `just-the-docs 0.12.0`, `webrick`; in einer Kopie von `_config.yml` `remote_theme` durch `theme: just-the-docs` ersetzen, `jekyll-remote-theme` durch `jekyll-seo-tag` und unter `defaults` `layout: default` für alle Seiten ergänzen (setzt GitHub Pages sonst selbst); mit `LANG=C.UTF-8` bauen, Ausgabe in eine Datei umleiten (nicht in `head` – das bricht den Bau ab); ansehen mit Playwright. Ohne `magick` Folien ebenfalls mit Playwright ansehen.
