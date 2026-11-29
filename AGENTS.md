@@ -93,8 +93,8 @@ Sparsam einsetzen: höchstens ein, zwei Kästen je Abschnitt.
 
 ### Folien als Abbildungen
 
-- Folien sind **SVG-Dateien** in `assets/folien/block-NN/`, Name `NN-thema.svg` (`02-drei-programme.svg`), Format 1280 × 720.
-- Einheitliches Layout: dunkelblaue Kopfleiste mit Titel, Fußzeile „Block NN · Thema“ und „Haus Lichtblick – Microsoft 365 · Folie N“, Programmfarben Outlook `#0F6CBD`, Word `#185ABD`, Excel `#107C41`. Keine Logos, keine Bildschirmfotos fremder Herkunft.
+- Folien sind **SVG-Dateien** in `assets/folien/block-NN/`, Name `NN-thema.svg` (`02-drei-programme.svg`), Format 1280 × 630 (Zeichenfläche 1280 × 720, oben bei `Y0 = 90` abgeschnitten: `viewBox="0 90 1280 630"`; Inhalt nicht oberhalb von y = 115).
+- Einheitliches Layout: **keine Kopfleiste und kein sichtbarer Titel** – der Titel steht als Überschrift (`##`) direkt über der Folie auf der Seite, in der SVG nur als `<title>`. Fußzeile „Block NN · Thema“ und „Haus Lichtblick – Microsoft 365 · Folie N“, Programmfarben Outlook `#0F6CBD`, Word `#185ABD`, Excel `#107C41`. Keine Logos, keine Bildschirmfotos fremder Herkunft.
 - Jede SVG hat `<title>` und `<desc>`; im Markdown ein Alternativtext, der den Inhalt beschreibt: `![Folie: …](../assets/folien/block-NN/NN-thema.svg)`.
 - Folien zeigen Schemata und Kernaussagen; der vollständige Text steht in der Lerneinheit. Keine Titelfolie, keine Zusammenfassungsfolie.
 - Erzeugt mit `_werkzeuge/folien-block-NN.py`; Änderungen im Skript machen und neu erzeugen, dann als PNG ansehen (z. B. `magick`).

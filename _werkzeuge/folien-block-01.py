@@ -4,6 +4,7 @@
 import sys, html
 OUT = sys.argv[1]
 W, H = 1280, 720
+Y0 = 90  # oberer Rand: ohne Kopfleiste beginnt die Folie hier (Titel steht als Überschrift auf der Seite)
 FONT = "Segoe UI, Aptos, Arial, Helvetica, sans-serif"
 NAVY = "#1F3A5F"; INK = "#1E2430"; MUTED = "#5B6472"; LINE = "#D5DAE1"
 OUTLOOK = "#0F6CBD"; WORD = "#185ABD"; EXCEL = "#107C41"; ONEDRIVE = "#2C7BC0"; ACCENT = "#E8A33D"
@@ -15,11 +16,9 @@ def text(x, y, s, size=28, weight="normal", fill=INK, anchor="start", italic=Fal
 def rect(x, y, w, h, fill="#fff", stroke="none", rx=12, sw=2):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
 def frame(nr, title, body, desc):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {Y0} {W} {H-Y0}" width="{W}" height="{H-Y0}" role="img" aria-labelledby="t d">
 <title id="t">{esc(title)}</title><desc id="d">{esc(desc)}</desc>
 {rect(0,0,W,H,"#FFFFFF",rx=0)}
-{rect(0,0,W,110,NAVY,rx=0)}
-{text(60,72,title,44,"bold","#FFFFFF")}
 {body}
 <line x1="60" y1="660" x2="{W-60}" y2="660" stroke="{LINE}" stroke-width="2"/>
 {text(60,694,"Block 01 · Orientierung in Microsoft 365",20,fill=MUTED)}
