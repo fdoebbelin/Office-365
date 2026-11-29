@@ -4,7 +4,7 @@
 import sys, html
 OUT = sys.argv[1]
 W, H = 1280, 720
-Y0 = 90  # oberer Rand: ohne Kopfleiste beginnt die Folie hier (Titel steht als Überschrift auf der Seite)
+Y0, Y1 = 90, 670  # sichtbarer Ausschnitt: ohne Kopfleiste und Fußzeile (Titel steht als Überschrift auf der Seite)
 FONT = "Segoe UI, Aptos, Arial, Helvetica, sans-serif"
 NAVY = "#1F3A5F"; INK = "#1E2430"; MUTED = "#5B6472"; LINE = "#D5DAE1"
 OUTLOOK = "#0F6CBD"; WORD = "#185ABD"; EXCEL = "#107C41"; ACCENT = "#E8A33D"; BAD = "#B3261E"
@@ -24,14 +24,11 @@ def pill(x, y, s, col, size=22, anchor="start"):
     x0 = x - w / 2 if anchor == "middle" else x
     return rect(x0, y - size - 6, w, size + 18, col, rx=(size + 18) / 2) + text(x0 + w / 2, y + 2, s, size, "bold", "#FFFFFF", "middle")
 def frame(nr, title, body, desc):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {Y0} {W} {H-Y0}" width="{W}" height="{H-Y0}" role="img" aria-labelledby="t d">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {Y0} {W} {Y1-Y0}" width="{W}" height="{Y1-Y0}" role="img" aria-labelledby="t d">
 <title id="t">{esc(title)}</title><desc id="d">{esc(desc)}</desc>
 <defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="{ACCENT}"/></marker></defs>
 {rect(0,0,W,H,"#FFFFFF",rx=0)}
 {body}
-<line x1="60" y1="660" x2="{W-60}" y2="660" stroke="{LINE}" stroke-width="2"/>
-{text(60,694,"Block 12 · Abschluss und Ausblick",20,fill=MUTED)}
-{text(W-60,694,"Haus Lichtblick – Microsoft 365  ·  Folie "+str(nr),20,fill=MUTED,anchor="end")}
 </svg>
 '''
 
