@@ -30,3 +30,111 @@ details > summary {
   cursor: pointer;
   font-weight: 600;
 }
+
+// ------------------------------------------------------------------
+// Kursmarke und Kursfarbe ($kurs-farbe, $kurs-akzent aus custom/setup.scss)
+// ------------------------------------------------------------------
+
+// Textlogo links oben: Farbfeld mit Kürzel, daneben zwei kurze Zeilen
+.site-title {
+  padding-top: $sp-2;
+  padding-bottom: $sp-2;
+}
+
+.kurs-marke {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.kurs-marke-zeichen {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.6rem;
+  background-color: $kurs-farbe;
+  border-bottom: 3px solid $kurs-akzent;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.kurs-marke-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.kurs-marke-name {
+  color: $kurs-farbe;
+  font-size: 1.05rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.kurs-marke-zusatz {
+  color: $grey-dk-100;
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// Dünne Leiste in der Kursfarbe über der ganzen Seite
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, $kurs-farbe 0%, $kurs-farbe 70%, $kurs-akzent 100%);
+  z-index: 1000;
+}
+
+// Navigation: aktiver Eintrag mit Farbbalken
+.nav-list .nav-list-item .nav-list-link.active {
+  background-image: none;
+  background-color: $kurs-zart;
+  box-shadow: inset 3px 0 0 $kurs-farbe;
+  color: $kurs-farbe;
+  font-weight: 600;
+}
+
+.nav-list .nav-list-item .nav-list-link:hover {
+  background-image: none;
+  background-color: $kurs-zart;
+}
+
+// Hauptüberschrift mit kurzem Akzentstrich
+.main-content h1:first-of-type::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 2px;
+  background-color: $kurs-akzent;
+}
+
+// Tabellen: Kopfzeile leicht in der Kursfarbe
+.main-content th {
+  background-color: $kurs-hell;
+  color: $body-heading-color;
+}
+
+.main-content th:empty {
+  background-color: transparent;
+}
+
+// Fußzeile der Seitenleiste
+.kurs-fuss {
+  margin: 0;
+  color: $grey-dk-000;
+}

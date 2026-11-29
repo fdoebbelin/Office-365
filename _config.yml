@@ -34,7 +34,15 @@ nav_sort: case_insensitive
 aux_links:
   "Kurs auf GitHub": "https://github.com/fdoebbelin/Office-365"
 gh_edit_link: false
-color_scheme: light
+
+# Kursmarke und Farbe. Für einen anderen Kurs diese Werte und
+# $kurs-farbe in _sass/custom/setup.scss ändern.
+color_scheme: kurs
+kurs:
+  kuerzel: "365"                       # Zeichen im Farbfeld des Textlogos, kurz halten
+  name: "Microsoft 365"                # erste Zeile des Textlogos
+  zusatz: "im Facility Management"     # zweite Zeile, kleiner
+  fusszeile: "Haus Lichtblick – alle Namen, Firmen und Adressen sind erfunden."
 
 # Farbige Hinweiskästen. Verwendung in Markdown:
 #   {: .tipp }
