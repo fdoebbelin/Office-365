@@ -150,7 +150,7 @@ const LOES = ['Outlook für E-Mails und Termine (Störungsmeldungen, Wartungster
     table([4500, 4570], [['Frage', 'Ihre Antwort'],
       ['Welche drei Dinge aus dem Kurs werde ich nächste Woche bei der Arbeit nutzen?', ''],
       ['Welchen Block möchte ich noch einmal wiederholen?', ''],
-      ['Welches Aufbaumodul nehme ich mir als Nächstes vor: Word, Excel oder Verknüpfung?', '']], { minHeight: 900 }),
+      ['Welches Themenmodul nehme ich mir als Nächstes vor – zu Outlook, Word oder Excel?', '']], { minHeight: 900 }),
     H1('Selbstcheck'),
     CHECK('Ich habe mindestens zehn der zwölf Fragen ohne Nachsehen beantwortet.'),
     CHECK('Ich habe eine Störungsmeldung mit gutem Betreff geschrieben und einen Termin dazu angelegt.'),

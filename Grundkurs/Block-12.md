@@ -15,7 +15,7 @@ has_children: true
 | **Übungsblatt** | [Übungsblatt Block 12](Block-12-Uebungsblatt.md) |
 | **Übungsdateien** | `Block-12-Kurzreferenz.docx` – siehe [unten](#uebungsdateien) |
 
-Geschafft: Sie haben Outlook, Word und Excel kennengelernt und alle drei miteinander verbunden. In diesem letzten Block schauen Sie zurück, was Sie jetzt können, sammeln die wichtigsten Tastenkürzel und typischen Fehler und werfen einen Blick nach vorn – auf Copilot und die Aufbaumodule. Neuer Stoff kommt nicht dazu.
+Geschafft: Sie haben Outlook, Word und Excel kennengelernt und alle drei miteinander verbunden. In diesem letzten Block schauen Sie zurück, was Sie jetzt können, sammeln die wichtigsten Tastenkürzel und typischen Fehler und werfen einen Blick nach vorn – auf Copilot und die Themenmodule. Neuer Stoff kommt nicht dazu.
 
 {: .lernziele }
 > - Einschätzen, welche Aufgaben im Haus Lichtblick Sie jetzt selbstständig erledigen können
@@ -96,13 +96,17 @@ Dieser Kurs übt Copilot bewusst nicht – dafür ist eine Lizenz nötig.
 
 ## Wie geht es weiter?
 
-![Folie: Die drei Aufbaumodule Word, Excel und Verknüpfung; jede Woche eine echte Aufgabe lösen](../assets/folien/block-12/05-wie-weiter.svg)
+![Folie: Themenmodule zu Outlook, Word und Excel, jedes Modul steht für sich; jede Woche eine echte Aufgabe lösen](../assets/folien/block-12/05-wie-weiter.svg)
 
-| Aufbaumodul | Themen |
+Nach dem Grundkurs geht es mit den **Themenmodulen** weiter. Jedes Modul behandelt ein Thema und steht für sich: Sie wählen aus, was Sie gerade brauchen – in beliebiger Reihenfolge.
+
+| Themenmodule | Zum Beispiel |
 |---|---|
-| **Word** | Absätze, Bilder, Tabellen, Rechnen in Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
-| **Excel** | WENN, SUMMEWENN, XVERWEIS, Text verbinden, Sortieren und Filtern mit dynamischen Arrays, bedingte Formatierung, Pivot-Tabellen |
-| **Verknüpfung** | Kassenbuch mit Datenüberprüfung und Schutz, Excel-Tabellen in Word einbetten oder verknüpfen, Serien-E-Mail |
+| [**Outlook**]({{ "/Module-Outlook/" | relative_url }}) | geteilte Kalender, Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln, Serien-E-Mail |
+| [**Word**]({{ "/Module-Word/" | relative_url }}) | Absätze, Bilder, Tabellen, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008, Excel-Tabelle in Word |
+| [**Excel**]({{ "/Module-Excel/" | relative_url }}) | WENN, SUMMEWENN, XVERWEIS, Zellbezüge, Sortieren und Filtern, bedingte Formatierung, Pivot-Tabellen, Auswahllisten, Blattschutz |
+
+Die Übersicht jedes Programms zeigt, welche Module schon fertig sind und welche noch folgen.
 
 {: .tipp }
 Am meisten lernen Sie im Alltag. Nehmen Sie sich jede Woche **eine echte Aufgabe** vor – eine Störungsmeldung, eine Liste, einen Aushang – und lösen Sie sie mit den Werkzeugen aus dem Kurs. Wo es hakt, schlagen Sie im passenden Block nach.
@@ -122,8 +126,8 @@ Am meisten lernen Sie im Alltag. Nehmen Sie sich jede Woche **eine echte Aufgabe
 **Ich habe vieles schon wieder vergessen. Ist das normal?**
 Ja. Was man nicht regelmäßig braucht, verblasst. Die Lerneinheiten bleiben online – schlagen Sie nach, wenn Sie etwas brauchen, und wiederholen Sie die Übungsblätter.
 
-**Mit welchem Aufbaumodul soll ich anfangen?**
-Mit dem Programm, das Sie im Alltag am meisten nutzen. Wer viele Listen führt, beginnt mit Excel; wer viele Briefe schreibt, mit Word.
+**Mit welchem Themenmodul soll ich anfangen?**
+Mit dem, das Sie im Alltag gerade brauchen. Die Module bauen nicht aufeinander auf. Wer viele Listen führt, schaut bei Excel; wer viele Briefe schreibt, bei Word; wer Termine mit dem Team abstimmt, bei Outlook.
 
 **Brauche ich Copilot?**
 Nein. Alles in diesem Kurs geht ohne. Copilot kann Arbeit abnehmen, ersetzt aber nicht das Verständnis.
@@ -136,7 +140,7 @@ Können Sie …
 - [ ] die Tastenkürzel für Speichern, Rückgängig, Kopieren, Einfügen und Drucken auswendig?
 - [ ] drei typische Fehler nennen und sagen, wie Sie sie vermeiden?
 - [ ] in einem Satz erklären, was Copilot ist und worauf Sie achten?
-- [ ] sagen, welches Aufbaumodul Sie als Nächstes angehen?
+- [ ] sagen, welches Themenmodul Sie als Nächstes angehen?
 
 ## Für Coaching
 
@@ -149,8 +153,8 @@ Können Sie …
 >
 > **Copilot:** nur zeigen oder erzählen, nicht üben. Den Merksatz betonen.
 >
-> **Abschluss:** Gemeinsam den nächsten Schritt festlegen – ein Aufbaumodul oder eine konkrete Aufgabe aus dem Arbeitsalltag. Falls gewünscht, eine Teilnahmebestätigung ausstellen.
+> **Abschluss:** Gemeinsam den nächsten Schritt festlegen – ein Themenmodul oder eine konkrete Aufgabe aus dem Arbeitsalltag. Falls gewünscht, eine Teilnahmebestätigung ausstellen.
 
 ## Weiter
 
-Der Grundkurs ist abgeschlossen. Zurück zur [Übersicht des Grundkurses](index.md) – oder weiter mit einem der Aufbaumodule.
+Der Grundkurs ist abgeschlossen. Zurück zur [Übersicht des Grundkurses](index.md) – oder weiter mit den Themenmodulen zu [Outlook]({{ "/Module-Outlook/" | relative_url }}), [Word]({{ "/Module-Word/" | relative_url }}) und [Excel]({{ "/Module-Excel/" | relative_url }}).

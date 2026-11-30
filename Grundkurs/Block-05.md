@@ -64,7 +64,7 @@ Aus Punkten Zahlen machen: Liste markieren und auf „Nummerierung“ klicken. E
 **Navigationsbereich:** Registerkarte **„Ansicht“** → Häkchen bei **„Navigationsbereich“**. Links erscheint die Gliederung aus Ihren Überschriften. Ein Klick springt an die Stelle – praktisch bei langen Protokollen.
 
 {: .merke }
-Formatvorlagen sind die „Vorlagen“ im Titel dieses Blocks. Sie gehören zu jedem Dokument. Ganze Dokumentvorlagen – etwa ein Briefbogen – kommen im Aufbaumodul Word.
+Formatvorlagen sind die „Vorlagen“ im Titel dieses Blocks. Sie gehören zu jedem Dokument. Ganze Dokumentvorlagen – etwa ein Briefbogen – kommen im [Themenmodul „Eigene Dokumentvorlagen“]({{ "/Module-Word/" | relative_url }}).
 
 ## Eine Tabelle einfügen
 

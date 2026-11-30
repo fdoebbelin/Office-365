@@ -90,7 +90,7 @@ Ersetzen Sie unten „[Ihr Name]“ durch Ihren Namen und speichern Sie mit **St
 | Monat mit dem höchsten Verbrauch | Januar (4.850 kWh) |
 | Monat mit dem niedrigsten Verbrauch | August (3.240 kWh) |
 
-**Aufgabe 6** – Weder Tabelle noch Diagramm ändern sich in Word. Beim normalen Einfügen nimmt Word eine **Kopie** mit: Die Tabelle wird eine Word-Tabelle, das Diagramm bringt seine Daten mit. Ändern sich die Zahlen in Excel, kopieren Sie Tabelle und Diagramm neu. Wie man beides **verknüpft**, sodass Word sich mitändert, zeigt das Aufbaumodul „Verknüpfung“.
+**Aufgabe 6** – Weder Tabelle noch Diagramm ändern sich in Word. Beim normalen Einfügen nimmt Word eine **Kopie** mit: Die Tabelle wird eine Word-Tabelle, das Diagramm bringt seine Daten mit. Ändern sich die Zahlen in Excel, kopieren Sie Tabelle und Diagramm neu. Wie man beides **verknüpft**, sodass Word sich mitändert, zeigt das Themenmodul „Excel-Tabelle in Word“ in den Word-Themenmodulen.
 
 Der fertige Bericht steht in `Block-11-Loesung-Bericht.docx`.
 

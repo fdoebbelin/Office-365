@@ -53,7 +53,7 @@ Michael Braun von DesignWerk (2. OG) meldet: Die Zugangskarten seiner Firma funk
 |---|---|
 | Welche drei Dinge aus dem Kurs werde ich nächste Woche bei der Arbeit nutzen? | |
 | Welchen Block möchte ich noch einmal wiederholen? | |
-| Welches Aufbaumodul nehme ich mir als Nächstes vor: Word, Excel oder Verknüpfung? | |
+| Welches Themenmodul nehme ich mir als Nächstes vor – zu Outlook, Word oder Excel? | |
 
 ## Selbstcheck
 

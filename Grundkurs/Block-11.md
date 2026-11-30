@@ -72,7 +72,7 @@ Word nimmt das Diagramm **mit seinen Daten** mit („eingebettet“). Es bleibt 
 Soll das Diagramm nur ein festes Bild sein, wählen Sie in den Einfügeoptionen **„Bild“**. Ein Bild lässt sich nicht mehr bearbeiten, ist aber kleiner und sieht auf jedem PC gleich aus.
 
 {: .merke }
-Wie Sie Tabellen und Diagramme so **verknüpfen**, dass Word sich mit Excel ändert, zeigt das Aufbaumodul „Verknüpfung“.
+Wie Sie Tabellen und Diagramme so **verknüpfen**, dass Word sich mit Excel ändert, zeigt das [Themenmodul „Excel-Tabelle in Word“]({{ "/Module-Word/" | relative_url }}).
 
 ## Den Bericht als Anhang versenden
 
@@ -119,7 +119,7 @@ So entsteht im Haus Lichtblick jeder Bericht an die Hausverwaltung: der Jahresbe
 ## Häufige Fragen
 
 **Warum ändert sich die Tabelle in Word nicht, wenn ich Excel ändere?**
-Beim normalen Einfügen nimmt Word eine Kopie. Für eine Verbindung gibt es eigene Einfügeoptionen – Thema im Aufbaumodul „Verknüpfung“.
+Beim normalen Einfügen nimmt Word eine Kopie. Für eine Verbindung gibt es eigene Einfügeoptionen – Thema im [Themenmodul „Excel-Tabelle in Word“]({{ "/Module-Word/" | relative_url }}).
 
 **Kann ich auch die Excel-Datei selbst anhängen?**
 Ja, genauso: „Datei anfügen“ und die Excel-Datei wählen. Die Hausverwaltung bekommt dann die Zahlen zum Weiterrechnen.

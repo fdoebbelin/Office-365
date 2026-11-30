@@ -158,7 +158,7 @@ function bericht(loesung) {
     H2('Aufgabe 4'),
     table([4500, 4570], [['Lücke', 'Angabe'], ['Stromverbrauch 2025 in kWh', '47.850'], ['Monat mit dem höchsten Verbrauch', 'Januar (4.850 kWh)'], ['Monat mit dem niedrigsten Verbrauch', 'August (3.240 kWh)']]),
     H2('Aufgabe 6'),
-    P('Weder Tabelle noch Diagramm ändern sich in Word. Beim normalen Einfügen nimmt Word eine **Kopie** mit: Die Tabelle wird eine Word-Tabelle, das Diagramm bringt seine Daten mit. Ändern sich die Zahlen in Excel, kopieren Sie Tabelle und Diagramm neu. Wie man beides **verknüpft**, sodass Word sich mitändert, zeigt das Aufbaumodul „Verknüpfung“.'),
+    P('Weder Tabelle noch Diagramm ändern sich in Word. Beim normalen Einfügen nimmt Word eine **Kopie** mit: Die Tabelle wird eine Word-Tabelle, das Diagramm bringt seine Daten mit. Ändern sich die Zahlen in Excel, kopieren Sie Tabelle und Diagramm neu. Wie man beides **verknüpft**, sodass Word sich mitändert, zeigt das Themenmodul „Excel-Tabelle in Word“ in den Word-Themenmodulen.'),
     P('Der fertige Bericht steht in Block-11-Loesung-Bericht.docx.'),
   ], 'Übungsblatt Block 11 · Microsoft 365 im Facility Management');
 })();
