@@ -101,6 +101,8 @@ defaults:
 module:
   - ordner: Grundkurs
     titel: Grundkurs
+  - ordner: Module-Outlook
+    titel: "Outlook – Themenmodule"
   - ordner: Aufbau-Word
     titel: Aufbaumodul Word
   - ordner: Aufbau-Excel

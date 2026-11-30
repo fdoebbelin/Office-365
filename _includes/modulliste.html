@@ -1,0 +1,23 @@
+{%- comment -%}
+Tabelle der Themenmodule aus der Kopfzeile (Front Matter) der Übersichtsseite.
+Aufruf in Module-<Programm>/index.md: include modulliste.html
+Jeder Eintrag unter „themen“: titel, inhalt, voraussetzung, seite (Dateiname ohne .md).
+Gibt es die Seite schon, wird der Titel verlinkt und der Stand „verfügbar“ angezeigt,
+sonst „geplant“. Mit „stand“ lässt sich der Stand überschreiben (z. B. „in Arbeit“).
+{%- endcomment -%}
+{%- assign ordner = page.path | remove: "index.md" -%}
+<table>
+<thead><tr><th>Modul</th><th>Worum es geht</th><th>Voraussetzung</th><th>Stand</th></tr></thead>
+<tbody>
+{%- for t in page.themen -%}
+{%- assign pfad = ordner | append: t.seite | append: ".md" -%}
+{%- assign ziel = site.pages | where: "path", pfad | first -%}
+<tr>
+<td>{% if ziel %}<a href="{{ ziel.url | relative_url }}"><strong>{{ t.titel }}</strong></a>{% else %}{{ t.titel }}{% endif %}</td>
+<td>{{ t.inhalt }}</td>
+<td>{{ t.voraussetzung }}</td>
+<td>{% if t.stand %}{{ t.stand }}{% elsif ziel %}verfügbar{% else %}geplant{% endif %}</td>
+</tr>
+{%- endfor %}
+</tbody>
+</table>

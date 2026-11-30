@@ -7,7 +7,7 @@ Aufbau des Repositorys, Umgebung, ungeprüfte Angaben, fehlende Dateien und Herk
 | Teil | Inhalt |
 |---|---|
 | [Grundkurs](Grundkurs/) | Block 01–12: Orientierung, Outlook (E-Mail, Kalender), Word (Texte, Struktur), Excel (Eingabe, Formeln, Auswertung, Diagramme), Programme verknüpfen, Abschluss mit Ausblick auf Copilot |
-| [Module-Outlook](Module-Outlook/) | Themenmodule Outlook (Entwurf): Übersicht, erstes Modul „Geteilte Kalender anlegen und nutzen“ in Arbeit – siehe „Themenmodule“ unten |
+| [Module-Outlook](Module-Outlook/) | Themenmodule Outlook: Übersicht mit Modulliste, erstes Modul „Geteilte Kalender anlegen und nutzen“ – siehe „Themenmodule“ unten |
 | [Aufbau-Word](Aufbau-Word/) | Absätze, Bilder, Tabellen, Rechnen in Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
 | [Aufbau-Excel](Aufbau-Excel/) | WENN, SUMMEWENN, XVERWEIS, SVERWEIS, INDEX/VERGLEICH, Text verbinden, Sortieren und Filtern mit dynamischen Arrays, bedingte Formatierung, Pivot-Tabellen |
 | [Aufbau-Verknüpfung](Aufbau-Verknüpfung/) | Kassenbuch mit Datenüberprüfung und Schutz, Excel-Tabellen in Word einfügen, einbetten oder verknüpfen, Serien-E-Mail |
@@ -17,11 +17,11 @@ Jeder Block des Grundkurses ist eine **Lerneinheit** auf einer Seite: Erklärung
 
 Die Gebäudedaten, Kontakte, Mieterliste, Inventar, Energieverbrauch und Checklisten des Szenarios stehen in [`00 Referenz Haus Lichtblick.md`](00%20Referenz%20Haus%20Lichtblick.md). Alle Namen, Firmen und Adressen sind erfunden.
 
-## Themenmodule (Entwurf, Stand 2026-11-30)
+## Themenmodule (beschlossen 2026-11-30)
 
-Die Aufbaumodule Word, Excel und Verknüpfung sollen durch **Themenmodule** ersetzt werden: je Programm (Outlook, Word, Excel) eine Sammlung kurzer Module, die **nicht aufeinander aufbauen**. Jedes Modul behandelt ein Thema, setzt nur den Grundkurs voraus und hat eigene Übungsdateien. Begonnen ist die Übersicht für Outlook: [`Module-Outlook/index.md`](Module-Outlook/index.md), erstes Modul „Geteilte Kalender anlegen und nutzen“. Die bestehenden Aufbaumodule bleiben, bis über ihren Umbau entschieden ist.
+Die Aufbaumodule Word, Excel und Verknüpfung werden durch **Themenmodule** ersetzt: je Programm (Outlook, Word, Excel) eine Sammlung kurzer Module, die **nicht aufeinander aufbauen**. Jedes Modul behandelt ein Thema, setzt nur den Grundkurs voraus und hat eigene Übungsdateien. Begonnen ist Outlook: [`Module-Outlook/index.md`](Module-Outlook/index.md), erstes Modul „Geteilte Kalender anlegen und nutzen“. Die Modulliste steht in der Kopfzeile der Übersicht und lässt sich mit vier Zeilen je Thema erweitern (Regeln in `AGENTS.md` unter „Themenmodule“). Die alten Aufbaumodule werden Thema für Thema umgebaut und danach entfernt (freigegeben).
 
-Mögliche Themen, gezogen aus den vorhandenen Unterlagen (Quelle in Klammern; „neu“ = in den Unterlagen nicht enthalten, Vorschlag):
+Themen, gezogen aus den vorhandenen Unterlagen und bestätigt (Quelle in Klammern; „neu“ = in den Unterlagen nicht enthalten, Vorschlag):
 
 **Outlook**
 

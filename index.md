@@ -13,6 +13,7 @@ Kurs für Einsteigerinnen und Einsteiger: Outlook, Word und Excel im Arbeitsallt
 | Teil | Inhalt |
 |---|---|
 | [Grundkurs]({{ "/Grundkurs/" | relative_url }}) | Block 01–12: Orientierung, Outlook (E-Mail, Kalender), Word (Texte, Struktur), Excel (Eingabe, Formeln, Auswertung, Diagramme), Programme verknüpfen, Abschluss |
+| [Outlook – Themenmodule]({{ "/Module-Outlook/" | relative_url }}) | Kurze, eigenständige Module: geteilte Kalender, Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln und mehr |
 | Aufbaumodul Word | Absätze, Bilder, Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
 | Aufbaumodul Excel | WENN, SUMMEWENN, XVERWEIS, Text verbinden, Sortieren und Filtern, bedingte Formatierung, Pivot-Tabellen |
 | Aufbaumodul Verknüpfung | Kassenbuch mit Datenüberprüfung, Excel-Tabellen in Word, Serien-E-Mail |
