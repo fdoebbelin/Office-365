@@ -19,7 +19,7 @@ Alle Übungen spielen im **Haus Lichtblick**, einem Berliner Bürogebäude. Sie 
 - **Programme verknüpfen:** Excel-Tabellen und -Diagramme in Word und Outlook
 - **Übungsblöcke:** Praxisfall und Selbsttest, dazu ein Abschluss mit Kurzreferenz und einem Ausblick auf Copilot
 
-**Aufbaumodule** vertiefen Word (Formatvorlagen, Dokumentvorlagen, Geschäftsbrief nach DIN 5008), Excel (WENN, XVERWEIS, bedingte Formatierung, Pivot-Tabellen) und die Verknüpfung der Programme (Serien-E-Mail).
+**Themenmodule** zu Outlook, Word und Excel vertiefen einzelne Aufgaben – etwa geteilte Kalender, Formatvorlagen und Inhaltsverzeichnis, den Geschäftsbrief nach DIN 5008, XVERWEIS oder Pivot-Tabellen. Jedes Modul steht für sich und setzt nur den Grundkurs voraus.
 
 Zu jedem Block gibt es eine Lerneinheit mit Abbildungen und Schritt-für-Schritt-Anleitungen, ein Übungsblatt zum Ausdrucken, echte Word- und Excel-Dateien zum Üben mit Lösungen, einen Selbstcheck und Hinweise für Coaches.
 

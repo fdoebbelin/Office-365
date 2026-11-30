@@ -8,6 +8,8 @@ Aufbau des Repositorys, Umgebung, ungeprüfte Angaben, fehlende Dateien und Herk
 |---|---|
 | [Grundkurs](Grundkurs/) | Block 01–12: Orientierung, Outlook (E-Mail, Kalender), Word (Texte, Struktur), Excel (Eingabe, Formeln, Auswertung, Diagramme), Programme verknüpfen, Abschluss mit Ausblick auf Copilot |
 | [Module-Outlook](Module-Outlook/) | Themenmodule Outlook: Übersicht mit Modulliste, erstes Modul „Geteilte Kalender anlegen und nutzen“ – siehe „Themenmodule“ unten |
+| [Module-Word](Module-Word/) | Themenmodule Word: Übersicht mit Modulliste, alle Module geplant (Quelle: Aufbau-Word, Aufbau-Verknüpfung) |
+| [Module-Excel](Module-Excel/) | Themenmodule Excel: Übersicht mit Modulliste, alle Module geplant (Quelle: Aufbau-Excel, Aufbau-Verknüpfung, Materialien) |
 | [Aufbau-Word](Aufbau-Word/) | Absätze, Bilder, Tabellen, Rechnen in Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
 | [Aufbau-Excel](Aufbau-Excel/) | WENN, SUMMEWENN, XVERWEIS, SVERWEIS, INDEX/VERGLEICH, Text verbinden, Sortieren und Filtern mit dynamischen Arrays, bedingte Formatierung, Pivot-Tabellen |
 | [Aufbau-Verknüpfung](Aufbau-Verknüpfung/) | Kassenbuch mit Datenüberprüfung und Schutz, Excel-Tabellen in Word einfügen, einbetten oder verknüpfen, Serien-E-Mail |

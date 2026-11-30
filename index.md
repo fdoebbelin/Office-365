@@ -13,13 +13,12 @@ Kurs für Einsteigerinnen und Einsteiger: Outlook, Word und Excel im Arbeitsallt
 | Teil | Inhalt |
 |---|---|
 | [Grundkurs]({{ "/Grundkurs/" | relative_url }}) | Block 01–12: Orientierung, Outlook (E-Mail, Kalender), Word (Texte, Struktur), Excel (Eingabe, Formeln, Auswertung, Diagramme), Programme verknüpfen, Abschluss |
-| [Outlook – Themenmodule]({{ "/Module-Outlook/" | relative_url }}) | Kurze, eigenständige Module: geteilte Kalender, Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln und mehr |
-| Aufbaumodul Word | Absätze, Bilder, Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
-| Aufbaumodul Excel | WENN, SUMMEWENN, XVERWEIS, Text verbinden, Sortieren und Filtern, bedingte Formatierung, Pivot-Tabellen |
-| Aufbaumodul Verknüpfung | Kassenbuch mit Datenüberprüfung, Excel-Tabellen in Word, Serien-E-Mail |
+| [Outlook – Themenmodule]({{ "/Module-Outlook/" | relative_url }}) | Geteilte Kalender, Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln, Serien-E-Mail und mehr |
+| [Word – Themenmodule]({{ "/Module-Word/" | relative_url }}) | Absätze, Bilder, Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008, Excel-Tabelle in Word |
+| [Excel – Themenmodule]({{ "/Module-Excel/" | relative_url }}) | WENN, SUMMEWENN, XVERWEIS, Zellbezüge, Sortieren und Filtern, bedingte Formatierung, Pivot-Tabellen, Auswahllisten, Blattschutz, Diagramme |
 | Materialien | Nachschlagen und Vertiefen: Oberflächen, Befehle, Zellbezüge, Diagramme, Pivot-Tabellen |
 
-**So arbeiten Sie damit:** Jeder Block des Grundkurses ist eine Lerneinheit auf einer Seite – Erklärungen mit Abbildungen, Schritt-für-Schritt-Anleitungen, Selbstcheck und Hinweise für Coaching. Dazu gehören ein Übungsblatt und Übungsdateien zum Herunterladen. Die Daten des Szenarios stehen in der [Referenzliste Haus Lichtblick]({{ "/referenz/" | relative_url }}).
+**So arbeiten Sie damit:** Der **Grundkurs** führt Block für Block durch die drei Programme. Danach wählen Sie aus den **Themenmodulen**, was Sie gerade brauchen: Jedes Modul behandelt ein Thema, steht für sich und setzt nur den Grundkurs voraus. Grundkurs-Blöcke und Module sind Lerneinheiten auf einer Seite – Erklärungen mit Abbildungen, Schritt-für-Schritt-Anleitungen, Selbstcheck und Hinweise für Coaching. Dazu gehören ein Übungsblatt und Übungsdateien zum Herunterladen. Die Daten des Szenarios stehen in der [Referenzliste Haus Lichtblick]({{ "/referenz/" | relative_url }}).
 
 ## Übungsblätter, Handouts und Übungsdateien
 

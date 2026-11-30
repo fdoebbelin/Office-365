@@ -164,21 +164,22 @@ slides.append(("04-copilot", "Ausblick: Copilot", b,
 
 # 5 Wie geht es weiter?
 b = ""
-mods = [(WORD, "Aufbau Word", ["Absätze, Bilder, Tabellen", "Felder, Kopf- und Fußzeilen", "Formatvorlagen, Inhaltsverzeichnis", "Geschäftsbrief nach DIN 5008"]),
-        (EXCEL, "Aufbau Excel", ["WENN, SUMMEWENN", "XVERWEIS", "Filter und bedingte Formatierung", "Pivot-Tabellen"]),
-        (NAVY, "Aufbau Verknüpfung", ["Kassenbuch mit Datenüberprüfung", "Excel in Word: einbetten", "oder verknüpfen", "Serien-E-Mail"])]
+mods = [(OUTLOOK, "Outlook – Themenmodule", ["Geteilte Kalender", "Signatur, Abwesenheitsnotiz", "Kontaktlisten, Regeln", "Serien-E-Mail"]),
+        (WORD, "Word – Themenmodule", ["Absätze, Bilder, Tabellen", "Kopf- und Fußzeilen, Felder", "Formatvorlagen, Inhaltsverzeichnis", "Geschäftsbrief nach DIN 5008"]),
+        (EXCEL, "Excel – Themenmodule", ["WENN, SUMMEWENN, XVERWEIS", "Sortieren und Filtern", "Bedingte Formatierung", "Pivot-Tabellen, Auswahllisten"])]
 for i, (col, h, lines) in enumerate(mods):
     x = 60 + i * 395; w = 370
-    b += rect(x, 150, w, 300, "#FFFFFF", LINE, 14, 2)
+    b += rect(x, 150, w, 280, "#FFFFFF", LINE, 14, 2)
     b += f'<path d="M{x} 164 a14 14 0 0 1 14 -14 h{w-28} a14 14 0 0 1 14 14 v50 h-{w} z" fill="{col}"/>'
     b += text(x + w / 2, 194, h, 24, "bold", "#FFFFFF", "middle")
     for k, t in enumerate(lines): b += f'<circle cx="{x+30}" cy="{254+k*44}" r="5" fill="{col}"/>' + text(x + 46, 261 + k * 44, t, 19, fill=INK)
-b += rect(60, 480, 1160, 140, SOFTX, EXCEL, 14, 2)
-b += text(90, 525, "Am besten lernen Sie im Alltag:", 24, "bold", INK)
-b += text(90, 562, "Nehmen Sie sich jede Woche eine echte Aufgabe vor – eine Störungsmeldung, eine Liste,", 20, fill=INK)
-b += text(90, 592, "einen Aushang – und lösen Sie sie mit den Werkzeugen aus dem Kurs.", 20, fill=INK)
+b += text(640, 478, "Jedes Modul steht für sich – wählen Sie, was Sie gerade brauchen.", 22, "bold", NAVY, "middle")
+b += rect(60, 500, 1160, 130, SOFTX, EXCEL, 14, 2)
+b += text(90, 540, "Am besten lernen Sie im Alltag:", 24, "bold", INK)
+b += text(90, 575, "Nehmen Sie sich jede Woche eine echte Aufgabe vor – eine Störungsmeldung, eine Liste,", 20, fill=INK)
+b += text(90, 605, "einen Aushang – und lösen Sie sie mit den Werkzeugen aus dem Kurs.", 20, fill=INK)
 slides.append(("05-wie-weiter", "Wie geht es weiter?", b,
-  "Drei Aufbaumodule: Word mit Absätzen, Bildern, Tabellen, Feldern, Kopf- und Fußzeilen, Formatvorlagen, Inhaltsverzeichnis und Geschäftsbrief nach DIN 5008; Excel mit WENN, SUMMEWENN, XVERWEIS, Filtern, bedingter Formatierung und Pivot-Tabellen; Verknüpfung mit Kassenbuch, Excel in Word einbetten oder verknüpfen und Serien-E-Mail. Darunter der Rat: jede Woche eine echte Aufgabe mit den Werkzeugen aus dem Kurs lösen."))
+  "Themenmodule zu drei Programmen, jedes Modul steht für sich: Outlook mit geteilten Kalendern, Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln und Serien-E-Mail; Word mit Absätzen, Bildern, Tabellen, Kopf- und Fußzeilen, Feldern, Formatvorlagen, Inhaltsverzeichnis und Geschäftsbrief nach DIN 5008; Excel mit WENN, SUMMEWENN, XVERWEIS, Sortieren und Filtern, bedingter Formatierung, Pivot-Tabellen und Auswahllisten. Darunter der Rat: jede Woche eine echte Aufgabe mit den Werkzeugen aus dem Kurs lösen."))
 
 for i, (name, title, body, desc) in enumerate(slides, 1):
     open(f"{OUT}/{name}.svg", "w", encoding="utf-8").write(frame(i, title, body, desc))
