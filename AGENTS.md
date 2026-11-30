@@ -1,6 +1,6 @@
 # Office-365 – Regeln für KI-Agenten
 
-Dieses Repository enthält den Kurs **„Microsoft 365 – Outlook, Word und Excel im Facility Management“**: einen Grundkurs mit zwölf Blöcken und drei Aufbaumodule für Einsteigerinnen und Einsteiger. Die Unterlagen sind für das **Selbststudium** und das **Einzelcoaching** gedacht und folgen **keinem festen Zeitplan**. Inhalte auf Deutsch. Das Repository ist öffentlich; alle Kursunterlagen erscheinen als Website mit Navigation auf GitHub Pages (<https://fdoebbelin.github.io/Office-365/>), dort gibt es auch die Übungsdateien zum Herunterladen.
+Dieses Repository enthält den Kurs **„Microsoft 365 – Outlook, Word und Excel im Facility Management“**: einen Grundkurs mit zwölf Blöcken und **Themenmodule** zu Outlook, Word und Excel für Einsteigerinnen und Einsteiger. Die Unterlagen sind für das **Selbststudium** und das **Einzelcoaching** gedacht und folgen **keinem festen Zeitplan**. Inhalte auf Deutsch. Das Repository ist öffentlich; alle Kursunterlagen erscheinen als Website mit Navigation auf GitHub Pages (<https://fdoebbelin.github.io/Office-365/>), dort gibt es auch die Übungsdateien zum Herunterladen.
 
 Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie über `CLAUDE.md` (`@AGENTS.md`), andere Agenten (OpenCode, Codex …) lesen sie direkt. Wer eine Regel ändert, ändert sie hier.
 
@@ -26,7 +26,8 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 | `STRUKTUR.md` | Aufbau, Version und Umgebung, ungeprüfte Angaben, fehlende Dateien, Herkunft |
 | `00 Referenz Haus Lichtblick.md` | **Szenario-Daten**: Gebäude, Räume, Personen, Dienstleister, Mieterliste, Inventar, Energieverbrauch, Wartungsprotokoll, Checklisten |
 | `Grundkurs/` | `index.md` (Übersicht), je Block die Lerneinheit `Block-NN.md` und das Übungsblatt `Block-NN-Uebungsblatt.md`; Block 06 und 07 sind Übungsblöcke (Praxisfall, Selbsttest) ohne neuen Stoff |
-| `Aufbau-Word/`, `Aufbau-Excel/`, `Aufbau-Verknüpfung/` | je `00 Ablauf.md` und nummerierte Einheiten `NN Thema.md`, Ergänzungen als `NNa Thema.md` |
+| `Module-Outlook/` (später `Module-Word/`, `Module-Excel/`) | Themenmodule: `index.md` (Übersicht mit Modulliste) und je Modul die Lerneinheit `Thema.md` und das Übungsblatt `Thema-Uebungsblatt.md` |
+| `Aufbau-Word/`, `Aufbau-Excel/`, `Aufbau-Verknüpfung/` | alte Aufbaumodule, werden in Themenmodule umgebaut und danach entfernt (Löschen freigegeben 2026-11-30) |
 | `Materialien/Word/`, `Materialien/Excel/` | Nachschlage- und Vertiefungsmaterial ohne festen Platz im Ablauf |
 | `assets/folien/block-NN/` | Folien als SVG-Abbildungen, eingebunden in die Lerneinheit |
 | `_resources/` | Word- und Excel-Dateien zum Download, je Modul ein Unterordner |
@@ -93,11 +94,11 @@ Sparsam einsetzen: höchstens ein, zwei Kästen je Abschnitt.
 
 ### Folien als Abbildungen
 
-- Folien sind **SVG-Dateien** in `assets/folien/block-NN/`, Name `NN-thema.svg` (`02-drei-programme.svg`), Format 1280 × 580 (Zeichenfläche 1280 × 720, sichtbar nur der Ausschnitt `Y0, Y1 = 90, 670`: `viewBox="0 90 1280 580"`; Inhalt zwischen y = 115 und y = 640).
+- Folien sind **SVG-Dateien** in `assets/folien/block-NN/` (Themenmodule: `assets/folien/<programm>-<thema>/`, etwa `outlook-geteilte-kalender/`), Name `NN-thema.svg` (`02-drei-programme.svg`), Format 1280 × 580 (Zeichenfläche 1280 × 720, sichtbar nur der Ausschnitt `Y0, Y1 = 90, 670`: `viewBox="0 90 1280 580"`; Inhalt zwischen y = 115 und y = 640).
 - Einheitliches Layout: **keine Kopfleiste, kein sichtbarer Titel, keine Fußzeile** – der Titel steht als Überschrift (`##`) direkt über der Folie auf der Seite, in der SVG nur als `<title>`. Programmfarben Outlook `#0F6CBD`, Word `#185ABD`, Excel `#107C41`. Keine Logos, keine Bildschirmfotos fremder Herkunft.
 - Jede SVG hat `<title>` und `<desc>`; im Markdown ein Alternativtext, der den Inhalt beschreibt: `![Folie: …](../assets/folien/block-NN/NN-thema.svg)`.
 - Folien zeigen Schemata und Kernaussagen; der vollständige Text steht in der Lerneinheit. Keine Titelfolie, keine Zusammenfassungsfolie.
-- Erzeugt mit `_werkzeuge/folien-block-NN.py`; Änderungen im Skript machen und neu erzeugen, dann als PNG ansehen (z. B. `magick`).
+- Erzeugt mit `_werkzeuge/folien-block-NN.py` bzw. `_werkzeuge/folien-<programm>-<thema>.py`; Änderungen im Skript machen und neu erzeugen, dann als PNG ansehen (z. B. `magick`).
 
 ### Übungsblatt und Übungsdateien
 
@@ -110,9 +111,19 @@ Sparsam einsetzen: höchstens ein, zwei Kästen je Abschnitt.
 - Erzeugt mit `_werkzeuge/` (`block-NN-docx.js` mit dem npm-Paket `docx`, `block-NN-xlsx.py` mit `openpyxl`). Nach dem Erzeugen prüfen: Word-Dateien gegen das Schema validieren, Excel-Werte auslesen und mit den Lösungen vergleichen.
 - Die Aufbaumodule nennen zum Teil noch Dateien nach altem Schema (`Uebung-A1-…`); beim Erstellen auf das neue Namensschema wechseln und `STRUKTUR.md` („Fehlende Dateien“) nachführen.
 
-### Aufbaumodule
+### Themenmodule (`Module-<Programm>/`)
 
-- **Einheiten der Aufbaumodule:** Kopfzeile mit Übung → Erklärung mit Menüwegen → Übung im Szenario. Neue Einheiten in `00 Ablauf.md` eintragen. Zeitangaben entfallen beim Umstellen.
+Die Themenmodule ersetzen die Aufbaumodule (Entscheidung 2026-11-30): je Programm eine Sammlung **kurzer Module, die nicht aufeinander aufbauen**. Jedes Modul behandelt ein Thema, setzt nur Blöcke des Grundkurses voraus und hat eigene Übungsdateien. Themenliste mit Quellen in `STRUKTUR.md`.
+
+- **Modulliste erweitern:** In der Kopfzeile von `Module-<Programm>/index.md` steht unter `themen` je Modul `titel`, `inhalt`, `voraussetzung` und `seite` (Dateiname der Lerneinheit ohne `.md`). Der Baustein `_includes/modulliste.html` macht daraus die Tabelle; gibt es die Seite, ist das Modul verlinkt und „verfügbar“, sonst „geplant“ (`stand` überschreibt das). Neues Thema = vier Zeilen.
+- **Lerneinheit** `Module-<Programm>/Thema.md` (Dateiname ohne Umlaute, Wörter mit `-`): gleicher Aufbau wie die Lerneinheit im Grundkurs (siehe oben), aber kürzer – ein Thema, wenige Abschnitte. In der Kurztabelle „Voraussetzung“ nur Grundkurs-Blöcke, nie andere Module. Kein Verweis „Weiter“, stattdessen „Zurück zur Übersicht“.
+- **Kopfzeilen:** Übersicht `title: "Outlook – Themenmodule"`, `has_children: true`; Lerneinheit `parent: "Outlook – Themenmodule"`, `has_children: true`, ohne `nav_order` (alphabetisch); Übungsblatt `title: "Übungsblatt"`, `parent:` Titel der Lerneinheit, `grand_parent: "Outlook – Themenmodule"`.
+- **Dateien:** Downloads in `_resources/Module-<Programm>/Thema/`, Namen `<Programm>-Thema-Uebungsblatt.docx`, `<Programm>-Thema-Inhalt.docx` / `.xlsx`; Skripte `_werkzeuge/<programm>-<thema>-docx.js` usw.
+- Ein neuer Ordner `Module-<Programm>` kommt in `_config.yml` unter `module` und auf die Startseite.
+
+### Aufbaumodule (alt)
+
+- Werden Thema für Thema in Themenmodule umgebaut; danach den alten Ordner entfernen und Verweise (Startseite, README, Grundkurs Block 12, `STRUKTUR.md`) nachführen. Bis dahin gilt: Kopfzeile mit Übung → Erklärung mit Menüwegen → Übung im Szenario, Zeitangaben entfallen beim Umstellen.
 
 ### Form
 
@@ -140,6 +151,7 @@ nav_order: 1
 - `parent` ist der **Titel** der übergeordneten Seite, wörtlich gleich. Titel von Seiten mit Unterseiten müssen eindeutig sein.
 - `nav_order` als Zahl; sie legt die Reihenfolge unter derselben übergeordneten Seite fest.
 - Grundkurs: `Grundkurs/index.md` → Lerneinheit `Block-NN.md` (Titel „Block NN – Thema“, `has_children: true`) → Übungsblatt (1).
+- Themenmodule: `Module-<Programm>/index.md` → Lerneinheit `Thema.md` → Übungsblatt (siehe „Themenmodule“).
 - Ändert sich Titel oder Programm eines Blocks, auch die Tabelle in `Grundkurs/index.md` und die Verweise „Weiter“ der Nachbarblöcke anpassen.
 - `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `README.md`, `STRUKTUR.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
 - Übergangsweise blendet `_config.yml` (`defaults`) Aufbaumodule und Materialien noch aus der Navigation aus, bis sie Kopfzeilen haben.
@@ -156,7 +168,7 @@ Alle Kurse auf GitHub Pages haben dieselbe Gestaltung, jeder Kurs mit einer **ei
 
 ### Downloads
 
-- **Zuordnung zum Modul über den Ordner:** `_resources/Grundkurs/Block-NN/`, `_resources/Aufbau-Word/`, `_resources/Aufbau-Excel/`, `_resources/Aufbau-Verknüpfung/`, `_resources/Materialien/`. Ordnernamen genau wie die Modulordner; die Module und ihre Reihenfolge stehen in `_config.yml` unter `module`.
+- **Zuordnung zum Modul über den Ordner:** `_resources/Grundkurs/Block-NN/`, `_resources/Module-<Programm>/Thema/`, `_resources/Aufbau-Word/`, `_resources/Aufbau-Excel/`, `_resources/Aufbau-Verknüpfung/`, `_resources/Materialien/`. Ordnernamen genau wie die Modulordner; die Module und ihre Reihenfolge stehen in `_config.yml` unter `module`.
 - Die Seiten listen die Dateien selbst auf (Baustein `_includes/downloads.html`): die Startseite alle, jede Lerneinheit die ihres Blocks. Dateien mit „Loesung“ im Namen erscheinen als Lösung.
 - Office-Dateien lassen sich nicht als Text prüfen – Inhalt im Commit beschreiben.
 
@@ -164,7 +176,7 @@ Alle Kurse auf GitHub Pages haben dieselbe Gestaltung, jeder Kurs mit einer **ei
 
 - **Öffentlich:** Seite und Repository sind öffentlich, Lösungen eingeschlossen (so gewollt).
 - Jekyll lässt Ordner mit `_` sonst weg; `_resources` steht deshalb in `_config.yml` unter `include`. `_werkzeuge` bleibt bewusst draußen.
-- Kursdateien dürfen kein `{{` oder `{%` enthalten, sonst stört das den Build. Ausnahmen: `index.md` und die Blockseiten `Grundkurs/Block-NN.md` (für `downloads.html` und `relative_url`).
+- Kursdateien dürfen kein `{{` oder `{%` enthalten, sonst stört das den Build. Ausnahmen: `index.md`, die Blockseiten `Grundkurs/Block-NN.md` sowie Übersichten und Lerneinheiten in `Module-<Programm>/` (für `downloads.html`, `modulliste.html` und `relative_url`).
 - Anker mit Umlauten sind unzuverlässig; eigene Anker ASCII schreiben (`{: #uebungsdateien }`).
 - Nach dem Push zeigt GitHub unter „Actions“ („pages build and deployment“), ob der Build geklappt hat.
 
@@ -177,7 +189,7 @@ git -c core.quotePath=false ls-files | grep -vE '\.md$|^_config\.yml$|^_includes
 grep -rn "2019\|2016\|Office 20\|Tabellentools\|Diagrammtools" --include=*.md .   # alte Versionen/Menüs
 grep -rn "Strg *+ *[BIU]\b" --include=*.md .                      # englische Kürzel – Treffer einzeln prüfen
 grep -rnE "=(SUM|AVERAGE|COUNT|IF|VLOOKUP)\(" --include=*.md Aufbau-Excel Materialien/Excel Grundkurs   # englische Funktionen in Excel
-grep -rln "{{\|{%" --include=*.md . | grep -vE '^(\./)?(index|AGENTS)\.md$|^(\./)?Grundkurs/Block-[0-9]{2}\.md$'   # Liquid-Zeichen stören Jekyll – darf nichts liefern
+grep -rln "{{\|{%" --include=*.md . | grep -vE '^(\./)?(index|AGENTS)\.md$|^(\./)?Grundkurs/Block-[0-9]{2}\.md$|^(\./)?Module-[A-Za-z]+/[A-Za-z-]+\.md$'   # Liquid-Zeichen stören Jekyll – darf nichts liefern
 git -c core.quotePath=false ls-files '*.md' | grep -vE '^(AGENTS|CLAUDE|HANDOFF|README|STRUKTUR)\.md$|^_resources/|^Aufbau-|^Materialien/' | while IFS= read -r f; do head -1 "$f" | grep -qx -- '---' || echo "ohne Kopfzeile: $f"; done   # darf nichts liefern
 grep -rnE "[0-9]{1,2}:[0-9]{2}( |–|-)|Minuten|[0-9] Min\b|Tag [12]\b" Grundkurs/Block-[0-9][0-9].md Grundkurs/*Uebungsblatt.md | grep -vE 'Uhr|Minuten vorher'   # Zeitangaben in Lerneinheiten – darf nichts liefern (Uhrzeiten von Terminen mit „Uhr“ und Erinnerungen sind erlaubt)
 ```

@@ -7,6 +7,7 @@ Aufbau des Repositorys, Umgebung, ungeprüfte Angaben, fehlende Dateien und Herk
 | Teil | Inhalt |
 |---|---|
 | [Grundkurs](Grundkurs/) | Block 01–12: Orientierung, Outlook (E-Mail, Kalender), Word (Texte, Struktur), Excel (Eingabe, Formeln, Auswertung, Diagramme), Programme verknüpfen, Abschluss mit Ausblick auf Copilot |
+| [Module-Outlook](Module-Outlook/) | Themenmodule Outlook: Übersicht mit Modulliste, erstes Modul „Geteilte Kalender anlegen und nutzen“ – siehe „Themenmodule“ unten |
 | [Aufbau-Word](Aufbau-Word/) | Absätze, Bilder, Tabellen, Rechnen in Tabellen, Felder, Kopf- und Fußzeilen, Formatvorlagen und Inhaltsverzeichnis, Dokumentvorlagen, Geschäftsbrief nach DIN 5008 |
 | [Aufbau-Excel](Aufbau-Excel/) | WENN, SUMMEWENN, XVERWEIS, SVERWEIS, INDEX/VERGLEICH, Text verbinden, Sortieren und Filtern mit dynamischen Arrays, bedingte Formatierung, Pivot-Tabellen |
 | [Aufbau-Verknüpfung](Aufbau-Verknüpfung/) | Kassenbuch mit Datenüberprüfung und Schutz, Excel-Tabellen in Word einfügen, einbetten oder verknüpfen, Serien-E-Mail |
@@ -15,6 +16,51 @@ Aufbau des Repositorys, Umgebung, ungeprüfte Angaben, fehlende Dateien und Herk
 Jeder Block des Grundkurses ist eine **Lerneinheit** auf einer Seite: Erklärungen mit Folienabbildungen, Schritt-für-Schritt-Anleitungen, farbige Hinweiskästen, Selbstcheck und Hinweise für Coaching. Dazu gehören ein **Übungsblatt** (als Seite und als Word-Datei) und **Übungsdateien** in Word und Excel. Alle zwölf Blöcke sind umgestellt; Block 06 und 07 sind Übungsblöcke (Praxisfall und Selbsttest zu Outlook und Word). Die Aufbaumodule beginnen mit `00 Ablauf.md`.
 
 Die Gebäudedaten, Kontakte, Mieterliste, Inventar, Energieverbrauch und Checklisten des Szenarios stehen in [`00 Referenz Haus Lichtblick.md`](00%20Referenz%20Haus%20Lichtblick.md). Alle Namen, Firmen und Adressen sind erfunden.
+
+## Themenmodule (beschlossen 2026-11-30)
+
+Die Aufbaumodule Word, Excel und Verknüpfung werden durch **Themenmodule** ersetzt: je Programm (Outlook, Word, Excel) eine Sammlung kurzer Module, die **nicht aufeinander aufbauen**. Jedes Modul behandelt ein Thema, setzt nur den Grundkurs voraus und hat eigene Übungsdateien. Begonnen ist Outlook: [`Module-Outlook/index.md`](Module-Outlook/index.md), erstes Modul „Geteilte Kalender anlegen und nutzen“. Die Modulliste steht in der Kopfzeile der Übersicht und lässt sich mit vier Zeilen je Thema erweitern (Regeln in `AGENTS.md` unter „Themenmodule“). Die alten Aufbaumodule werden Thema für Thema umgebaut und danach entfernt (freigegeben).
+
+Themen, gezogen aus den vorhandenen Unterlagen und bestätigt (Quelle in Klammern; „neu“ = in den Unterlagen nicht enthalten, Vorschlag):
+
+**Outlook**
+
+- Geteilte Kalender anlegen und nutzen (Grundkurs Block 03, „Häufige Fragen“: Kalender freigeben) – erstes Modul
+- Räume buchen über Raumpostfächer (Block 03, „Häufige Fragen“; im Szenario bisher nicht vorhanden)
+- Dateien als Link teilen statt anhängen (Block 11, „Den Bericht als Anhang versenden“)
+- Serien-E-Mail an die Mieter (Aufbau-Verknüpfung 03; braucht das klassische Outlook)
+- E-Mail-Signatur, Abwesenheitsnotiz, Kontaktlisten, Regeln für den Posteingang, Kennzeichnen und nachverfolgen, Suchen im Postfach (neu)
+
+**Word**
+
+- Absätze gestalten: Abstände, Einzüge, Listen (Aufbau-Word 01)
+- Bilder und SmartArt (Aufbau-Word 02)
+- Tabellen gestalten (Aufbau-Word 03)
+- Rechnen in Word-Tabellen (Aufbau-Word 04)
+- Feldfunktionen: Datum, Seitenzahl, Dokumenteigenschaften (Aufbau-Word 05)
+- Kopf- und Fußzeilen (Aufbau-Word 06)
+- Formatvorlagen und Inhaltsverzeichnis (Aufbau-Word 07, 07a)
+- Eigene Dokumentvorlagen (Aufbau-Word 08)
+- Geschäftsbrief nach DIN 5008 (Aufbau-Word 09)
+- Excel-Tabelle in Word: einfügen, einbetten oder verknüpfen (Aufbau-Verknüpfung 02, 02a)
+
+**Excel**
+
+- Als Tabelle formatieren (Aufbau-Excel 00, Einstieg)
+- Zellbezüge: relativ und absolut (Materialien/Excel, Zellbezüge; Szenario TechVision müsste ins Haus Lichtblick)
+- Rechnen mit Bedingung: WENN (Aufbau-Excel 01)
+- Summieren mit Bedingung: SUMMEWENN (Aufbau-Excel 01)
+- Werte nachschlagen: XVERWEIS, dazu SVERWEIS und INDEX/VERGLEICH lesen (Aufbau-Excel 01)
+- Texte verbinden: TEXTKETTE, TEXTVERKETTEN (Aufbau-Excel 00/01)
+- Mehrstufig sortieren und filtern (Aufbau-Excel 02)
+- Filtern mit Formeln: FILTER, SORTIEREN, EINDEUTIG (Aufbau-Excel 02)
+- Bedingte Formatierung, auch Wochenenden hervorheben (Aufbau-Excel 03, 03a)
+- Pivot-Tabellen und Pivot-Diagramme (Aufbau-Excel 04, Materialien Pivot-Leitfaden)
+- Auswahllisten mit Datenüberprüfung (Aufbau-Verknüpfung 01)
+- Blätter und Arbeitsmappen schützen (Aufbau-Verknüpfung 01)
+- Diagramme gestalten (Materialien/Excel, Diagramme)
+
+Nicht als Modul vorgesehen: Benutzeroberfläche, Registerkarten, Begriffe, Textformatierung, Dateneingabe, AutoAusfüllen (Materialien) – das deckt der Grundkurs ab; sie bleiben zum Nachschlagen.
 
 ## Website und Downloads
 
@@ -45,6 +91,7 @@ Diese Angaben ließen sich beim Umstellen auf Microsoft 365 nicht an einer laufe
 - Block 10 (Excel): „Säulen- oder Balkendiagramm einfügen“ → „Gruppierte Säulen“, „Kreis- oder Ringdiagramm einfügen“, Datenbeschriftungen → „Weitere Optionen“ mit „Prozentsatz“ und „Wert“, beim Drucken „Ausgewähltes Diagramm drucken“
 - Block 11: im neuen Outlook „Einfügen“ → „Datei anfügen“ → „Diesen PC durchsuchen“; in Word die Einfügeoptionen beim Einfügen eines Excel-Diagramms (Standard eingebettet? Option „Bild“) und einer Tabelle („Ursprüngliche Formatierung beibehalten“, „Nur den Text übernehmen“)
 - Block 07: E-Mail nur mit Bcc und leerem „An“ lässt sich im neuen Outlook senden
+- Outlook-Modul „Geteilte Kalender“ (neues Outlook; Bezeichnungen aus den Microsoft-Hilfeseiten, nicht am Gerät geprüft): Registerkarte „Start“ → „Kalender hinzufügen“ → „Leeren Kalender erstellen“ mit „Hinzufügen zu“ und „Speichern“; „Start“ → „Kalender freigeben“ mit Fenster „Freigabe und Berechtigungen“ und Schaltfläche „Freigeben“; Stufen „Kann anzeigen, wenn ich beschäftigt bin“, „Kann Titel und Speicherorte anzeigen“, „Kann alle Details anzeigen“, „Kann bearbeiten“, „Delegieren“; „Annehmen“ in der Freigabe-E-Mail; **unsicher:** „Alle anzeigen“ in der Kalenderliste, „Geteilte Ansicht“, Auswahl des Kalenders oben im Fenster „Neues Ereignis“, Rechtsklick → „Entfernen“, ob ein zusätzlicher Kalender eine eigene Farbe bekommt
 
 ## Fehlende Dateien
 
