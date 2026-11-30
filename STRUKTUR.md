@@ -91,6 +91,7 @@ Diese Angaben ließen sich beim Umstellen auf Microsoft 365 nicht an einer laufe
 - Block 10 (Excel): „Säulen- oder Balkendiagramm einfügen“ → „Gruppierte Säulen“, „Kreis- oder Ringdiagramm einfügen“, Datenbeschriftungen → „Weitere Optionen“ mit „Prozentsatz“ und „Wert“, beim Drucken „Ausgewähltes Diagramm drucken“
 - Block 11: im neuen Outlook „Einfügen“ → „Datei anfügen“ → „Diesen PC durchsuchen“; in Word die Einfügeoptionen beim Einfügen eines Excel-Diagramms (Standard eingebettet? Option „Bild“) und einer Tabelle („Ursprüngliche Formatierung beibehalten“, „Nur den Text übernehmen“)
 - Block 07: E-Mail nur mit Bcc und leerem „An“ lässt sich im neuen Outlook senden
+- Outlook-Modul „Geteilte Kalender“ (neues Outlook; Bezeichnungen aus den Microsoft-Hilfeseiten, nicht am Gerät geprüft): Registerkarte „Start“ → „Kalender hinzufügen“ → „Leeren Kalender erstellen“ mit „Hinzufügen zu“ und „Speichern“; „Start“ → „Kalender freigeben“ mit Fenster „Freigabe und Berechtigungen“ und Schaltfläche „Freigeben“; Stufen „Kann anzeigen, wenn ich beschäftigt bin“, „Kann Titel und Speicherorte anzeigen“, „Kann alle Details anzeigen“, „Kann bearbeiten“, „Delegieren“; „Annehmen“ in der Freigabe-E-Mail; **unsicher:** „Alle anzeigen“ in der Kalenderliste, „Geteilte Ansicht“, Auswahl des Kalenders oben im Fenster „Neues Ereignis“, Rechtsklick → „Entfernen“, ob ein zusätzlicher Kalender eine eigene Farbe bekommt
 
 ## Fehlende Dateien
 
