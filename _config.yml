@@ -103,11 +103,9 @@ module:
     titel: Grundkurs
   - ordner: Module-Outlook
     titel: "Outlook – Themenmodule"
-  - ordner: Aufbau-Word
-    titel: Aufbaumodul Word
-  - ordner: Aufbau-Excel
-    titel: Aufbaumodul Excel
-  - ordner: Aufbau-Verknüpfung
-    titel: Aufbaumodul Verknüpfung
+  - ordner: Module-Word
+    titel: "Word – Themenmodule"
+  - ordner: Module-Excel
+    titel: "Excel – Themenmodule"
   - ordner: Materialien
     titel: Materialien zum Nachschlagen
