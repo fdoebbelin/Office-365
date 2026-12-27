@@ -31,7 +31,7 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 - Folien: Kopfleiste mit Titel und Fußzeile entfernt, Titel steht nur noch als Überschrift auf der Seite; Format jetzt 1280 × 580 (#3, #4)
 - Block 01: neuer Abschnitt „Übungsdateien herunterladen und öffnen“ (#5)
 
-**Sitzung 2026-12-27:** Eingang `inbox/` für Sendungen aus der Poststelle eingerichtet (nur lokal, per `.gitignore` aus dem öffentlichen Repo gehalten, von der Website ausgeschlossen); Regeln in `AGENTS.md` unter „Eingang“. In `00-Poststelle/verteiler.yaml` als Ziel `office-365` eingetragen (gepusht). Erste Sendung `inbox/block+blei.pdf` (Organisationsanweisung von 1970, Scan mit Textebene) ausgewertet: alle Richtlinien in eigenen Worten als Ideenliste in `IDEEN.md` (BB-01 bis BB-125, Grundsätze BB-G1 bis BB-G13). Die PDF liegt weiter im Eingang.
+**Sitzung 2026-12-27:** Eingang `inbox/` für Sendungen aus der Poststelle eingerichtet (nur lokal, per `.gitignore` aus dem öffentlichen Repo gehalten, von der Website ausgeschlossen); Regeln in `AGENTS.md` unter „Eingang“. In `00-Poststelle/verteiler.yaml` als Ziel `office-365` eingetragen (gepusht). Erste Sendung `inbox/block+blei.pdf` (Organisationsanweisung von 1970, Scan mit Textebene) ausgewertet: alle Richtlinien in eigenen Worten als Ideenliste in `IDEEN.md` (BB-01 bis BB-125, Grundsätze BB-G1 bis BB-G13). Die PDF wurde danach auf Wunsch gelöscht, der Eingang ist leer.
 
 ## Nächster Schritt
 
@@ -42,7 +42,7 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 
 ## Offene Entscheidungen
 
-- **Ideen aus „Block und Blei“:** Welche der sieben Bündelvorschläge am Ende von `IDEEN.md` kommen in die Themenliste von `STRUKTUR.md`? Bleibt die PDF im Eingang oder wird sie gelöscht (nur mit Freigabe)?
+- **Ideen aus „Block und Blei“:** Welche der sieben Bündelvorschläge am Ende von `IDEEN.md` kommen in die Themenliste von `STRUKTUR.md`?
 
 - **Materialien:** Zellbezüge (TechVision) und Pivot-Leitfaden (Online-Shop) ins Szenario Haus Lichtblick übertragen?
 - **Veröffentlichung:** In der Wissensbasis `fdoebbelin/Knowledge` trägt die Quelle „Microsoft 365 im Facility Management – Grundkurs und Aufbaumodule“ `draft: true`. Wird der Kurs öffentlich, dort `draft` entfernen.

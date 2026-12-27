@@ -6,7 +6,7 @@ Sammlung von Ideen für Lerneinheiten, Themenmodule und Kästen. Nicht auf der W
 
 ## Aus „Block und Blei“ (1970)
 
-**Quelle:** „Block und Blei“, Organisationsanweisung der Melitta-Werke, Ausgabe Mai 1970, 93 Seiten, Scan mit Textebene (Eingang, Sendung `block+blei.pdf`, nur lokal). Ausgewertet 2026-12-27.
+**Quelle:** „Block und Blei“, Organisationsanweisung der Melitta-Werke, Ausgabe Mai 1970, 93 Seiten, Scan mit Textebene (kam als Sendung `block+blei.pdf` in den Eingang). Ausgewertet und danach gelöscht 2026-12-27.
 
 **Umgang mit der Quelle:**
 
