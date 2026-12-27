@@ -31,6 +31,8 @@ Der Kurs ist auf Microsoft 365 mit dem neuen Outlook umgestellt und für **Selbs
 - Folien: Kopfleiste mit Titel und Fußzeile entfernt, Titel steht nur noch als Überschrift auf der Seite; Format jetzt 1280 × 580 (#3, #4)
 - Block 01: neuer Abschnitt „Übungsdateien herunterladen und öffnen“ (#5)
 
+**Sitzung 2026-12-27:** Eingang `inbox/` für Sendungen aus der Poststelle eingerichtet (nur lokal, per `.gitignore` aus dem öffentlichen Repo gehalten, von der Website ausgeschlossen); Regeln in `AGENTS.md` unter „Eingang“. In `00-Poststelle/verteiler.yaml` als Ziel `office-365` eingetragen (committet, nicht gepusht).
+
 ## Nächster Schritt
 
 1. Alle Word- und Excel-Dateien einmal in Microsoft 365 öffnen (lokal nur gegen das Schema geprüft bzw. ausgelesen, nicht angesehen), besonders die Diagramme in `Block-10-Loesung-Diagramme.xlsx` und `Block-11-Strom.xlsx`.
