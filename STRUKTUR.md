@@ -104,7 +104,7 @@ Im Grundkurs fehlt nichts mehr: Folien, Übungsblätter und Übungsdateien aller
 
 ## Arbeiten mit KI-Agenten
 
-Regeln für Coding-Agenten stehen in [`AGENTS.md`](AGENTS.md) (Claude Code liest sie über `CLAUDE.md`), der Stand für die nächste Sitzung in [`HANDOFF.md`](HANDOFF.md).
+Regeln für Coding-Agenten stehen in [`AGENTS.md`](AGENTS.md) (Claude Code liest sie über `CLAUDE.md`), der Stand für die nächste Sitzung in [`HANDOFF.md`](HANDOFF.md). Sendungen aus der Poststelle (Chatprotokolle, PDFs, Entwürfe) kommen in den Eingang `inbox/`; er bleibt lokal und wird nicht veröffentlicht (Regeln in `AGENTS.md` unter „Eingang“).
 
 ## Herkunft
 

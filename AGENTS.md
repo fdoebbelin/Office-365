@@ -6,7 +6,7 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 
 ## Sitzungen
 
-1. **Zu Beginn** `HANDOFF.md` lesen: Stand, nächster Schritt, offene Entscheidungen. Danach `README.md` (Kursbeschreibung) und `STRUKTUR.md` (Aufbau und Arbeitsstand) für den Überblick.
+1. **Zu Beginn** `HANDOFF.md` lesen: Stand, nächster Schritt, offene Entscheidungen. Danach `README.md` (Kursbeschreibung) und `STRUKTUR.md` (Aufbau und Arbeitsstand) für den Überblick. Liegt Post in `inbox/`, kurz melden (siehe „Eingang“).
 2. **Während der Arbeit** kleine Schritte, je abgeschlossener Einheit ein Commit (siehe unten).
 3. **Am Ende** `HANDOFF.md` nachführen und committen: Stand, Erledigtes, nächster Schritt, offene Entscheidungen. Kurz halten – Details stehen in den Commits.
 
@@ -34,6 +34,17 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 | `_werkzeuge/` | Skripte, die Folien und Office-Dateien erzeugen (nicht auf der Website) |
 | `index.md`, `_config.yml`, `_includes/`, `_sass/` | Startseite, Konfiguration, Bausteine und Farben der Website |
 | `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md` | Regeln und Übergabe für Agenten |
+| `inbox/` | Eingang für Sendungen aus der Poststelle, nur lokal (siehe „Eingang“) |
+
+## Eingang (`inbox/`)
+
+Die Poststelle (`../00-Poststelle`, Kürzel `office-365` in `verteiler.yaml`) stellt Sendungen für diesen Kurs in `inbox/` zu: Chatprotokolle, PDFs, Entwürfe, Office-Dateien. Der Eingang wird **geleert, nicht gepflegt** – er ist keine Ablage.
+
+- **Nur lokal:** Das Repository ist öffentlich. `.gitignore` hält alles in `inbox/` außer `.gitkeep` aus Git heraus, `_config.yml` hält den Ordner von der Website fern. Sendungen nie committen, nie mit `git add -f` erzwingen.
+- **Postlage:** Fragt der Nutzer danach oder liegt zu Sitzungsbeginn Post im Eingang, die Sendungen auflisten (Name, Größe, worum es geht) und vorschlagen, wohin der Inhalt gehört (Block, Themenmodul, Referenzliste, `STRUKTUR.md`, offene Entscheidung in `HANDOFF.md`).
+- **Verarbeiten:** Erst nach Bestätigung. Den Inhalt in die Kursdateien übernehmen und dabei alle Regeln dieser Datei anwenden (Szenario, Version, deutsche Oberfläche, Form). Nichts ungeprüft übernehmen: Menüwege und Funktionen aus Sendungen gelten als ungeprüft, bis sie sicher stimmen (sonst in `STRUKTUR.md` unter „Vor dem ersten Kurs prüfen“). Keine persönlichen Angaben aus Sendungen (Namen, Arbeitgeber, Adressen, Hostnamen, Zugangsdaten) in Kursdateien. Im Commit die verarbeitete Sendung mit Dateinamen nennen.
+- **Sendungen selbst nicht verändern.** Wird eine Datei gebraucht (etwa eine Office-Datei), eine Kopie an den richtigen Platz legen und dort bearbeiten.
+- **Leeren:** Verarbeitete oder verworfene Sendungen nur mit Freigabe des Nutzers löschen – sie liegen nicht in Git und sind danach weg. `inbox/.gitkeep` bleibt.
 
 ## Inhaltliche Regeln
 
@@ -185,7 +196,7 @@ Alle Kurse auf GitHub Pages haben dieselbe Gestaltung, jeder Kurs mit einer **ei
 Es gibt keine automatischen Tests. Vor jedem Commit:
 
 ```bash
-git -c core.quotePath=false ls-files | grep -vE '\.md$|^_config\.yml$|^_includes/.+\.html$|^_sass/.+\.scss$|^_werkzeuge/.+\.(py|js)$|^assets/folien/.+\.svg$|^_resources/.+\.(docx|dotx|xlsx|xltx)$'   # darf nichts liefern
+git -c core.quotePath=false ls-files | grep -vE '\.md$|^_config\.yml$|^\.gitignore$|^inbox/\.gitkeep$|^_includes/.+\.html$|^_sass/.+\.scss$|^_werkzeuge/.+\.(py|js)$|^assets/folien/.+\.svg$|^_resources/.+\.(docx|dotx|xlsx|xltx)$'   # darf nichts liefern
 grep -rn "2019\|2016\|Office 20\|Tabellentools\|Diagrammtools" --include=*.md .   # alte Versionen/Menüs
 grep -rn "Strg *+ *[BIU]\b" --include=*.md .                      # englische Kürzel – Treffer einzeln prüfen
 grep -rnE "=(SUM|AVERAGE|COUNT|IF|VLOOKUP)\(" --include=*.md Aufbau-Excel Materialien/Excel Grundkurs   # englische Funktionen in Excel

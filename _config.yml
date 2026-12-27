@@ -20,6 +20,7 @@ exclude:
   - HANDOFF.md
   - README.md
   - STRUKTUR.md
+  - inbox
 
 # Just the Docs
 search_enabled: true

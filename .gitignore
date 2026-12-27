@@ -1,0 +1,3 @@
+# Eingang der Poststelle: Sendungen bleiben lokal, das Repo ist öffentlich
+inbox/*
+!inbox/.gitkeep
