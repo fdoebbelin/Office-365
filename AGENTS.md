@@ -24,6 +24,7 @@ Diese Datei ist die **einzige Quelle** für die Regeln. Claude Code liest sie ü
 |---|---|
 | `README.md` | Link zur Website und Kursbeschreibung, keine Angaben zur Struktur |
 | `STRUKTUR.md` | Aufbau, Version und Umgebung, ungeprüfte Angaben, fehlende Dateien, Herkunft |
+| `IDEEN.md` | Ideen zur Weiterverfolgung (etwa aus Sendungen im Eingang), nicht auf der Website |
 | `00 Referenz Haus Lichtblick.md` | **Szenario-Daten**: Gebäude, Räume, Personen, Dienstleister, Mieterliste, Inventar, Energieverbrauch, Wartungsprotokoll, Checklisten |
 | `Grundkurs/` | `index.md` (Übersicht), je Block die Lerneinheit `Block-NN.md` und das Übungsblatt `Block-NN-Uebungsblatt.md`; Block 06 und 07 sind Übungsblöcke (Praxisfall, Selbsttest) ohne neuen Stoff |
 | `Module-Outlook/` (später `Module-Word/`, `Module-Excel/`) | Themenmodule: `index.md` (Übersicht mit Modulliste) und je Modul die Lerneinheit `Thema.md` und das Übungsblatt `Thema-Uebungsblatt.md` |
@@ -164,7 +165,7 @@ nav_order: 1
 - Grundkurs: `Grundkurs/index.md` → Lerneinheit `Block-NN.md` (Titel „Block NN – Thema“, `has_children: true`) → Übungsblatt (1).
 - Themenmodule: `Module-<Programm>/index.md` → Lerneinheit `Thema.md` → Übungsblatt (siehe „Themenmodule“).
 - Ändert sich Titel oder Programm eines Blocks, auch die Tabelle in `Grundkurs/index.md` und die Verweise „Weiter“ der Nachbarblöcke anpassen.
-- `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `README.md`, `STRUKTUR.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
+- `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `IDEEN.md`, `README.md`, `STRUKTUR.md` haben keine Kopfzeile und stehen in `_config.yml` unter `exclude`.
 - Übergangsweise blendet `_config.yml` (`defaults`) Aufbaumodule und Materialien noch aus der Navigation aus, bis sie Kopfzeilen haben.
 
 ### Gestaltung: Kursfarbe und Textlogo
@@ -201,7 +202,7 @@ grep -rn "2019\|2016\|Office 20\|Tabellentools\|Diagrammtools" --include=*.md . 
 grep -rn "Strg *+ *[BIU]\b" --include=*.md .                      # englische Kürzel – Treffer einzeln prüfen
 grep -rnE "=(SUM|AVERAGE|COUNT|IF|VLOOKUP)\(" --include=*.md Aufbau-Excel Materialien/Excel Grundkurs   # englische Funktionen in Excel
 grep -rln "{{\|{%" --include=*.md . | grep -vE '^(\./)?(index|AGENTS)\.md$|^(\./)?Grundkurs/Block-[0-9]{2}\.md$|^(\./)?Module-[A-Za-z]+/[A-Za-z-]+\.md$'   # Liquid-Zeichen stören Jekyll – darf nichts liefern
-git -c core.quotePath=false ls-files '*.md' | grep -vE '^(AGENTS|CLAUDE|HANDOFF|README|STRUKTUR)\.md$|^_resources/|^Aufbau-|^Materialien/' | while IFS= read -r f; do head -1 "$f" | grep -qx -- '---' || echo "ohne Kopfzeile: $f"; done   # darf nichts liefern
+git -c core.quotePath=false ls-files '*.md' | grep -vE '^(AGENTS|CLAUDE|HANDOFF|IDEEN|README|STRUKTUR)\.md$|^_resources/|^Aufbau-|^Materialien/' | while IFS= read -r f; do head -1 "$f" | grep -qx -- '---' || echo "ohne Kopfzeile: $f"; done   # darf nichts liefern
 grep -rnE "[0-9]{1,2}:[0-9]{2}( |–|-)|Minuten|[0-9] Min\b|Tag [12]\b" Grundkurs/Block-[0-9][0-9].md Grundkurs/*Uebungsblatt.md | grep -vE 'Uhr|Minuten vorher'   # Zeitangaben in Lerneinheiten – darf nichts liefern (Uhrzeiten von Terminen mit „Uhr“ und Erinnerungen sind erlaubt)
 ```
 
